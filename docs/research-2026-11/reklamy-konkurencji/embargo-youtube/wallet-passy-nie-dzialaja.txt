@@ -1,0 +1,44 @@
+lang=pol
+[   0.3-   4.7] Pada decyzja. Chcecie rozwijać lojalność swoich klientów w oparciu o technologię.
+[   6.0-  12.2] Ale oczywiście może też z-- pojawić się pytanie, czemu zamiast oferować aplikacji, by
+[  12.3-  15.8] nie oferować po prostu passów w Apple Wallet czy w Google Wallet?
+[  16.2-  20.2] Przecież wtedy klient nie musi ściągać aplikacji. Przecież nie muszę nią zarządzać.
+[  20.6-  27.0] Wszystko prostsze, prawda? No niestety, o ile może wydaje się to prostsze, na koniec dnia generuje
+[  27.0-  33.1] to znacznie mniej wartości. Należy sobie zadać pytanie, czy wasza lojalność, czy budowanie tej lojalności
+[  33.2-  36.3] jest kluczem dla was i jest czymś, na czym chcecie naprawdę skupić?
+[  36.8-  41.7] Czy ma to po prostu zastąpić wasze karteczki na pieczątki i tak naprawdę nie dawać więcej wartości?
+[  42.3-  48.5] Jeżeli ma to być zwykły taki add-on, o którym zaraz zapomnicie, jasne, możecie taki wallet generować.
+[  48.8-  53.5] Pamiętajcie tylko o tym, że ten wallet nie będzie skupiony na waszym brandzie.
+[  53.8-  59.5] Nie będzie generował dodatkowej wartości w postaci s-- dodatkowej sprzedaży, lojalności klientów.
+[  59.9-  65.0] Przykładowo sami otwórzcie dzisiaj na telefonie wasz Apple Wallet i zobaczcie, co tam macie.
+[  66.3-  72.5] Ile biletów na pociąg, na samolot, biletów do kina, karty swojego klienta w waszym
+[  72.6-  78.6] supermarkecie czy drogerii. Nagle, kiedy byśmy wrzucili tam także kartę waszego lokalu, wasz
+[  78.7-  85.7] lokal tak naprawdę znika. Zamiast skupiać się na tym, że kiedy wasz stały klient już dołączył do waszego systemu i
+[  85.8-  91.7] upsellingować, i generować więcej lojalności sprzedaży, stajecie się jednym z miliona passów w waszym walletcie.
+[  92.3-  97.8] Co więcej, jak już otworzycie ten wallet i ten pass, tak naprawdę nic tam nie możecie zrobić.
+[  98.1- 103.2] Staje się on pasywną kartą lojalnościową, taką jak ta karta, którą człowiek trzyma w kieszeni w spodniach.
+[ 103.7- 110.0] Nie możecie tu oferować żadnych specjalnych nagród, ofert, nie możecie generować sprzedaży w konkretne dni czy na konkretne
+[ 110.0- 114.2] produkty. Nie możecie także oferować sprzedaży w dowozie czy odbiorze.
+[ 115.4- 121.5] Nie ma tam żadnej dodatkowej aktywnej wartości. Zresztą powiedzmy sobie szczerze, gdyby taki wallet pass
+[ 121.6- 127.6] był odpowiedzią na dzisiejsze wyzwania w gastronomii, gdyby był tym najlepszym rozwiązaniem lojalnościowym, to czy te
+[ 127.7- 133.7] wszystkie wielkie sieci od McDonald'sa, Starbucksa budowałyby i rozwijałyby, inwestując
+[ 133.7- 138.2] setki milionów dolarów rocznie w swoje własne aplikacje, czy po prostu generowałyby wallet pass?
+[ 138.2- 145.0] Prawdopodobnie zaoszczędziłyby chętnie, ale wiedzą, że jedyny sposób, żeby zwiększać aktywnie sprzedaż, generować
+[ 145.0- 148.7] przychody, otwierać nowe kanały sprzedaży, wymagana jest aplikacja.
+[ 149.5- 153.0] Wallet może być dodatkiem, może być dodatkiem do waszej aplikacji, ale nie jego podstawą.
+[ 153.7- 157.1] Z Embargo natomiast dostajecie tak naprawdę własną aplikację na naszym portfelu.
+[ 157.8- 164.0] Kiedy klient otwiera aplikację, wybiera się do waszego lokalu lub już jest w środku, cały view-- cały interfejs
+[ 164.0- 170.1] będzie skupiony na was, waszych kolorach, z waszymi ofertami, z waszą komunikacją, z waszymi kanałami do zamówienia.
+[ 170.9- 177.2] Po to, żeby każdy ten klient, za każdym, kiedy otworzy waszą kartę lojalnościową, był zachęcony do ponownego zakupu, większego zakupu
+[ 178.5- 181.3] i pamiętał, że kiedy przyjdzie ponownie, będzie bliżej swojej nagrody.
+[ 182.7- 187.5] Chcemy wam dać realne narzędzia nie tylko do rozdawania nagród, ale do zwiększania sprzedaży.
+[ 188.2- 192.0] Ponadto z Embargo dostajecie nie tylko kartę lojalnościową. Dostajecie potężny CRM.
+[ 192.4- 198.4] Nie musicie podpisywać umowy z kolejną platformą, która wam te dane obrobi, może coś z nimi zrobi i pozwoli wam
+[ 198.5- 203.5] je wykorzystać. Nie potrzebujecie też kolejnej platformy, która wam zbuduje system do zamawiania z dowozem i odbiorem.
+[ 204.7- 210.7] Macie wszystko w jednym. Jednego partnera, jedną platformę, którą wasi klienci i wasza obsługa może używać.
+[ 212.4- 218.5] Jeżeli chcecie się dowiedzieć więcej, dlaczego najlepsze marki gastronomiczne, rozwijające się biznesy korzystają właśnie z Embargo,
+[ 219.8- 226.1] a nie z rozwiązań typu wallet pass, zabookujcie demo, odezwijcie się do nas, przeczytajcie testimonialie
+[ 226.2- 232.4] i case studies, opinie świetnych marek na rynku o tym, jak Embargo działa u nich lub
+[ 232.4- 238.1] po prostu dołączcie, a nasz zespół wesprze was, aby osiągnąć maksimum waszego sukcesu w oparciu o lojalność klientów.
+
+TEKST: [muzyka] Pada decyzja. Chcecie rozwijać lojalność swoich klientów w oparciu o technologię. Ale oczywiście może też z-- pojawić się pytanie, czemu zamiast oferować aplikacji, by nie oferować po prostu passów w Apple Wallet czy w Google Wallet? Przecież wtedy klient nie musi ściągać aplikacji. Przecież nie muszę nią zarządzać. Wszystko prostsze, prawda? No niestety, o ile może wydaje się to prostsze, na koniec dnia generuje to znacznie mniej wartości. Należy sobie zadać pytanie, czy wasza lojalność, czy budowanie tej lojalności jest kluczem dla was i jest czymś, na czym chcecie naprawdę skupić? Czy ma to po prostu zastąpić wasze karteczki na pieczątki i tak naprawdę nie dawać więcej wartości? Jeżeli ma to być zwykły taki add-on, o którym zaraz zapomnicie, jasne, możecie taki wallet generować. Pamiętajcie tylko o tym, że ten wallet nie będzie skupiony na waszym brandzie. Nie będzie generował dodatkowej wartości w postaci s-- dodatkowej sprzedaży, lojalności klientów. Przykładowo sami otwórzcie dzisiaj na telefonie wasz Apple Wallet i zobaczcie, co tam macie. Ile biletów na pociąg, na samolot, biletów do kina, karty swojego klienta w waszym supermarkecie czy drogerii. Nagle, kiedy byśmy wrzucili tam także kartę waszego lokalu, wasz lokal tak naprawdę znika. Zamiast skupiać się na tym, że kiedy wasz stały klient już dołączył do waszego systemu i upsellingować, i generować więcej lojalności sprzedaży, stajecie się jednym z miliona passów w waszym walletcie. Co więcej, jak już otworzycie ten wallet i ten pass, tak naprawdę nic tam nie możecie zrobić. Staje się on pasywną kartą lojalnościową, taką jak ta karta, którą człowiek trzyma w kieszeni w spodniach. Nie możecie tu oferować żadnych specjalnych nagród, ofert, nie możecie generować sprzedaży w konkretne dni czy na konkretne produkty. Nie możecie także oferować sprzedaży w dowozie czy odbiorze. Nie ma tam żadnej dodatkowej aktywnej wartości. Zresztą powiedzmy sobie szczerze, gdyby taki wallet pass był odpowiedzią na dzisiejsze wyzwania w gastronomii, gdyby był tym najlepszym rozwiązaniem lojalnościowym, to czy te wszystkie wielkie sieci od McDonald'sa, Starbucksa budowałyby i rozwijałyby, inwestując setki milionów dolarów rocznie w swoje własne aplikacje, czy po prostu generowałyby wallet pass? Prawdopodobnie zaoszczędziłyby chętnie, ale wiedzą, że jedyny sposób, żeby zwiększać aktywnie sprzedaż, generować przychody, otwierać nowe kanały sprzedaży, wymagana jest aplikacja. Wallet może być dodatkiem, może być dodatkiem do waszej aplikacji, ale nie jego podstawą. Z Embargo natomiast dostajecie tak naprawdę własną aplikację na naszym portfelu. Kiedy klient otwiera aplikację, wybiera się do waszego lokalu lub już jest w środku, cały view-- cały interfejs będzie skupiony na was, waszych kolorach, z waszymi ofertami, z waszą komunikacją, z waszymi kanałami do zamówienia. Po to, żeby każdy ten klient, za każdym, kiedy otworzy waszą kartę lojalnościową, był zachęcony do ponownego zakupu, większego zakupu i pamiętał, że kiedy przyjdzie ponownie, będzie bliżej swojej nagrody. Chcemy wam dać realne narzędzia nie tylko do rozdawania nagród, ale do zwiększania sprzedaży. Ponadto z Embargo dostajecie nie tylko kartę lojalnościową. Dostajecie potężny CRM. Nie musicie podpisywać umowy z kolejną platformą, która wam te dane obrobi, może coś z nimi zrobi i pozwoli wam je wykorzystać. Nie potrzebujecie też kolejnej platformy, która wam zbuduje system do zamawiania z dowozem i odbiorem. Macie wszystko w jednym. Jednego partnera, jedną platformę, którą wasi klienci i wasza obsługa może używać. Jeżeli chcecie się dowiedzieć więcej, dlaczego najlepsze marki gastronomiczne, rozwijające się biznesy korzystają właśnie z Embargo, a nie z rozwiązań typu wallet pass, zabookujcie demo, odezwijcie się do nas, przeczytajcie testimonialie i case studies, opinie świetnych marek na rynku o tym, jak Embargo działa u nich lub po prostu dołączcie, a nasz zespół wesprze was, aby osiągnąć maksimum waszego sukcesu w oparciu o lojalność klientów.

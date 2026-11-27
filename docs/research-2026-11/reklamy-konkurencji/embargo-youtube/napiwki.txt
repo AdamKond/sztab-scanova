@@ -1,0 +1,34 @@
+lang=pol
+[   0.3-   6.4] Po pandemii covidowej jestem pewien, że także u was, w waszym biznesie, większość waszych transakcji to
+[   6.5-  10.1] transakcje bezdotykowe, płacąc kartą czy telefonem.
+[  11.1-  17.2] Wpłynęło to także w sposób, jak ludzie zostawiają napiwki, w szczególności w kawiarniach, piekarniach, miejscach
+[  17.2-  23.3] tak zwanych grab and go. Kiedyś ci sami klienci, stali klienci zostawiali napiwki, mówiąc: „Reszta
+[  23.3-  26.3] dla pana, reszta dla pani”. Problem w tym, że dzisiaj tej reszty już nie ma.
+[  27.0-  33.5] Nagle wasz zespół zostaje z niczym. Słysząc setki czy tysiące takich historii od naszych klientów, postanowiliśmy
+[  33.5-  40.0] coś z tym zrobić. Stworzyliśmy Embargo Tipping, prosty system napiwkowy, który działa zarówno przez aplikację,
+[  40.3-  43.9] gdzie klienci mogą zostawić napiwek, odbierając pieczątkę lub nagrodę.
+[  44.7-  50.8] Wyobraźcie sobie, że każdy wasz stały klient, dostając darmową kawę czy zniżkę, nagle ma możliwość także wynagrodzić
+[  51.6-  57.8] ten zespół, który go regularnie obsługuje, zarówno kiedy zamawiają z dostawą, odbiorem czy
+[  57.8-  63.9] w lokalu. Dodatkowo dajemy wam także tak zwane terminale napiwkowe Embargo w waszych
+[  63.9-  70.0] kolorach, brandingu, z waszą wiadomością na nich, aby klienci zarówno ci, co używają Embargo, jak i ci, co może dzisiaj
+[  70.1-  73.3] jeszcze nie mają waszej karty lojalnościowej, mogli w prosty sposób zostawić napiwek.
+[  74.0-  80.1] Chcieliśmy uniknąć tego, aby klient był zmuszany do tego, tak jak to czasami jest na terminalach, kiedy za każdym razem,
+[  80.2-  84.4] przy każdej płatności, yy, niektóre POS-y oferują, yy, zostawienie napiwku.
+[  85.2-  91.1] Sprawia to, że klient jest w niezręcznej sytuacji, kiedy stoi przed obsługującym i musi wybrać, czy zostawia napiwek, czy nie.
+[  91.7-  97.8] Wydłuża to cały proces transakcji, w szczególności kiedy jest tak zwana tabaka, chcecie obsłużyć jak najwięcej klientów, nie
+[  97.8- 104.6] chcecie dodawać kolejnego kroku dla klienta. Dzięki Embargo zostawianie napiwku jest eleganckie, proste
+[ 104.7- 111.1] i bardzo proste do zarządzania dla was jako biznesu. Dzięki Embargo nagle nasi klienci,
+[ 111.3- 115.7] lokale gastronomiczne zaczęły zbierać dwa razy więcej, czasami nawet cztery razy więcej napiwków.
+[ 116.3- 120.2] Przykład kawiarni Miel w Poznaniu, która dzisiaj zbiera dwa razy tyle napiwków co kiedyś.
+[ 120.6- 126.7] Przykład Coffee Desku, który zebrał tysiące złote w pierwszych trzydziestu dniach, a reakcja ich pracowników była
+[ 126.8- 132.9] taka, że nigdy nie czuli się bardziej zmotywowani. I tu nie chodziło zawsze o nawet sumę tych napiwków, ale to, że naocznie widzieli,
+[ 133.2- 136.4] jak ich klienci dobrowolnie zostawiali te napiwki.
+[ 137.3- 143.5] Mogą to zrobić zarówno, yy, przed transakcją, kiedy stoją w kolejce, mogą zrobić po transakcji, nie zmieniając
+[ 143.6- 149.7] nic w serwisie. Dajemy wam narzędzie, żeby nie tylko wynagrodzić waszych klientów, nie tylko dać wam
+[ 149.7- 155.2] narzędzia do zwiększania sprzedaży i lojalności, ale także sposób wynagrodzić wasz ciężko pracujący zespół.
+[ 155.8- 161.9] W bardzo prosty sposób dzięki Embargo możecie zamienić groszaki, które obecnie wasz zespół dostaje, w tysiące złotych
+[ 161.9- 165.0] miesięcznie. Możecie to zrobić w jeden do trzech dni roboczych.
+[ 165.8- 171.9] Chcecie się dowiedzieć więcej na ten temat? Napiszcie do nas, zabukujcie demo lub po prostu wypuśćcie napiwki i zobaczcie na
+[ 171.9- 176.9] własnej skórze, jak wiele wasi klienci chcą zostawić, by wynagrodzić wasz ciężko pracujący zespół.
+
+TEKST: Po pandemii covidowej jestem pewien, że także u was, w waszym biznesie, większość waszych transakcji to transakcje bezdotykowe, płacąc kartą czy telefonem. Wpłynęło to także w sposób, jak ludzie zostawiają napiwki, w szczególności w kawiarniach, piekarniach, miejscach tak zwanych grab and go. Kiedyś ci sami klienci, stali klienci zostawiali napiwki, mówiąc: „Reszta dla pana, reszta dla pani”. Problem w tym, że dzisiaj tej reszty już nie ma. Nagle wasz zespół zostaje z niczym. Słysząc setki czy tysiące takich historii od naszych klientów, postanowiliśmy coś z tym zrobić. Stworzyliśmy Embargo Tipping, prosty system napiwkowy, który działa zarówno przez aplikację, gdzie klienci mogą zostawić napiwek, odbierając pieczątkę lub nagrodę. Wyobraźcie sobie, że każdy wasz stały klient, dostając darmową kawę czy zniżkę, nagle ma możliwość także wynagrodzić ten zespół, który go regularnie obsługuje, zarówno kiedy zamawiają z dostawą, odbiorem czy w lokalu. Dodatkowo dajemy wam także tak zwane terminale napiwkowe Embargo w waszych kolorach, brandingu, z waszą wiadomością na nich, aby klienci zarówno ci, co używają Embargo, jak i ci, co może dzisiaj jeszcze nie mają waszej karty lojalnościowej, mogli w prosty sposób zostawić napiwek. Chcieliśmy uniknąć tego, aby klient był zmuszany do tego, tak jak to czasami jest na terminalach, kiedy za każdym razem, przy każdej płatności, yy, niektóre POS-y oferują, yy, zostawienie napiwku. Sprawia to, że klient jest w niezręcznej sytuacji, kiedy stoi przed obsługującym i musi wybrać, czy zostawia napiwek, czy nie. Wydłuża to cały proces transakcji, w szczególności kiedy jest tak zwana tabaka, chcecie obsłużyć jak najwięcej klientów, nie chcecie dodawać kolejnego kroku dla klienta. Dzięki Embargo zostawianie napiwku jest eleganckie, proste i bardzo proste do zarządzania dla was jako biznesu. Dzięki Embargo nagle nasi klienci, lokale gastronomiczne zaczęły zbierać dwa razy więcej, czasami nawet cztery razy więcej napiwków. Przykład kawiarni Miel w Poznaniu, która dzisiaj zbiera dwa razy tyle napiwków co kiedyś. Przykład Coffee Desku, który zebrał tysiące złote w pierwszych trzydziestu dniach, a reakcja ich pracowników była taka, że nigdy nie czuli się bardziej zmotywowani. I tu nie chodziło zawsze o nawet sumę tych napiwków, ale to, że naocznie widzieli, jak ich klienci dobrowolnie zostawiali te napiwki. Mogą to zrobić zarówno, yy, przed transakcją, kiedy stoją w kolejce, mogą zrobić po transakcji, nie zmieniając nic w serwisie. Dajemy wam narzędzie, żeby nie tylko wynagrodzić waszych klientów, nie tylko dać wam narzędzia do zwiększania sprzedaży i lojalności, ale także sposób wynagrodzić wasz ciężko pracujący zespół. W bardzo prosty sposób dzięki Embargo możecie zamienić groszaki, które obecnie wasz zespół dostaje, w tysiące złotych miesięcznie. Możecie to zrobić w jeden do trzech dni roboczych. Chcecie się dowiedzieć więcej na ten temat? Napiszcie do nas, zabukujcie demo lub po prostu wypuśćcie napiwki i zobaczcie na własnej skórze, jak wiele wasi klienci chcą zostawić, by wynagrodzić wasz ciężko pracujący zespół.

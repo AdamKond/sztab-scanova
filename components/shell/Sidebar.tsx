@@ -1,6 +1,6 @@
 "use client";
 
-// Nawigacja — pięć ekranów, nic więcej. Client component, bo aktywny stan
+// Nawigacja — sześć ekranów, nic więcej. Client component, bo aktywny stan
 // liczymy z usePathname().
 import { usePathname } from "next/navigation";
 import type { SVGProps } from "react";
@@ -66,12 +66,22 @@ function IconMail(props: IconProps) {
   );
 }
 
+function IconFilm(props: IconProps) {
+  return (
+    <svg {...iconBase(props)}>
+      <rect x="3.5" y="5" width="17" height="14" rx="2.5" />
+      <path d="M7.5 5v14M16.5 5v14M3.5 9.5h4M3.5 14.5h4M16.5 9.5h4M16.5 14.5h4" />
+    </svg>
+  );
+}
+
 export const icons = {
   today: IconToday,
   chat: IconChat,
   star: IconStar,
   grid: IconGrid,
   mail: IconMail,
+  film: IconFilm,
 } as const;
 
 export type IconName = keyof typeof icons;
@@ -89,6 +99,7 @@ export const navItems: NavItem[] = [
   { href: "/klienci", label: "Klienci", icon: "star" },
   { href: "/baza", label: "Baza", icon: "grid" },
   { href: "/maile", label: "Maile", icon: "mail" },
+  { href: "/materialy", label: "Materiały", icon: "film" },
 ];
 
 export function isActive(pathname: string, href: string) {

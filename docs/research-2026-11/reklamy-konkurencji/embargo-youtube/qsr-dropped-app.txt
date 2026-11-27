@@ -1,0 +1,7 @@
+lang=eng
+[   0.2-   5.2] Hi, my name's Matt. I'm owner of Assenheims, an eight-site and growing QSR brand in London.
+[   5.4-  11.6] We switched from our own loyalty app to Embargo, including our POS system, just because we wanted an all-in-one solution, and
+[  11.7-  17.8] we found that they offered everything that we wanted. Plus, we worked closely with the team of developers to actually change the product to fit
+[  18.0-  22.3] more closely to what we wanted to do. If you're a growing hospitality business, check out Embargo.
+
+TEKST: Hi, my name's Matt. I'm owner of Assenheims, an eight-site and growing QSR brand in London. We switched from our own loyalty app to Embargo, including our POS system, just because we wanted an all-in-one solution, and we found that they offered everything that we wanted. Plus, we worked closely with the team of developers to actually change the product to fit more closely to what we wanted to do. If you're a growing hospitality business, check out Embargo. [upbeat music]

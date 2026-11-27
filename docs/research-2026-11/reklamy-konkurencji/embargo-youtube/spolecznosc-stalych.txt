@@ -1,0 +1,11 @@
+lang=pol
+[   0.2-   6.5] Nawet powiedziałbym, kiedy mówimy o Burger Kingu czy McDonaldzie, każdy z tych punktów często będzie miał tą
+[   6.5-  10.5] kluczową bazę klientów, która wokół mieszka, pracuje, która przychodzi regularnie.
+[  11.1-  17.1] I-i otwierając kolejny punkt, naprawdę naszym celem, nawet jeżeli już mamy znany-- znaną markę, jest zbudowanie
+[  17.1-  24.0] właśnie tych klientów, którzy nie przyjdą raz, ale przyjdą kilka razy, którzy przyprowadzą tych znajomych, przyprowadzą przyjaciół,
+[  24.5-  31.2] ee, przyprowadzą kolegów, koleżanki z pracy. I dzisiaj widzimy coś, co-co-co dla mnie jakby
+[  31.5-  37.6] wydawało się zawsze oczywiste, ee, że jakby gastronomia zaczyna wskakiwać na ten, na ten
+[  37.7-  43.8] poziom tego zrozumienia i-i-i tej, tej, tej adopcji jakby technologii, na której takie
+[  43.8-  47.6] branże jak hotelarstwo, linie lotnicze, supermarkety już były od wielu lat.
+
+TEKST: Nawet powiedziałbym, kiedy mówimy o Burger Kingu czy McDonaldzie, każdy z tych punktów często będzie miał tą kluczową bazę klientów, która wokół mieszka, pracuje, która przychodzi regularnie. I-i otwierając kolejny punkt, naprawdę naszym celem, nawet jeżeli już mamy znany-- znaną markę, jest zbudowanie właśnie tych klientów, którzy nie przyjdą raz, ale przyjdą kilka razy, którzy przyprowadzą tych znajomych, przyprowadzą przyjaciół, ee, przyprowadzą kolegów, koleżanki z pracy. I dzisiaj widzimy coś, co-co-co dla mnie jakby wydawało się zawsze oczywiste, ee, że jakby gastronomia zaczyna wskakiwać na ten, na ten poziom tego zrozumienia i-i-i tej, tej, tej adopcji jakby technologii, na której takie branże jak hotelarstwo, linie lotnicze, supermarkety już były od wielu lat.

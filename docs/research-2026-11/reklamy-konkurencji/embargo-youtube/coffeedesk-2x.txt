@@ -1,0 +1,10 @@
+lang=pol
+[   0.1-   6.2] Cześć, nazywam się Dominik Kropela. Jestem Sales and Marketing Managerem w CoffeeDesk i pracuję dla sześciu
+[   6.4-  12.5] warszawskich kawiarni specialty. Z Embargo współpracujemy już kilka dobrych lat, a nasi klienci
+[  12.6-  16.8] użyli naszej karty lojalnościowej już ponad dwieście tysięcy razy.
+[  16.9-  23.3] Rezultaty mówią same za siebie. Większość naszych stałych klientów zaczęła kupować już ponad dwa razy więcej
+[  23.4-  26.1] niż wcześniej, więc jesteśmy bardzo, bardzo zadowoleni.
+[  26.1-  32.1] Więc jeśli prowadzisz kawiarnię, piekarnię bądź inny biznes gastronomiczny, no to serdecznie zachęcam do
+[  32.5-  34.7] ściągnięcia i korzystania z Embargo.
+
+TEKST: Cześć, nazywam się Dominik Kropela. Jestem Sales and Marketing Managerem w CoffeeDesk i pracuję dla sześciu warszawskich kawiarni specialty. Z Embargo współpracujemy już kilka dobrych lat, a nasi klienci użyli naszej karty lojalnościowej już ponad dwieście tysięcy razy. Rezultaty mówią same za siebie. Większość naszych stałych klientów zaczęła kupować już ponad dwa razy więcej niż wcześniej, więc jesteśmy bardzo, bardzo zadowoleni. Więc jeśli prowadzisz kawiarnię, piekarnię bądź inny biznes gastronomiczny, no to serdecznie zachęcam do ściągnięcia i korzystania z Embargo. [muzyka]

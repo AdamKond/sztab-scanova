@@ -1,0 +1,8 @@
+lang=pol
+[   0.1-   4.3] Cześć, jestem Estera. Jestem project managerem w Blue Cactusie, restauracja z trzydziestoletnią tradycją.
+[   4.5-   7.0] Wdrożyliśmy Embargo i goście zaczęli wracać częściej.
+[   7.3-  10.1] Mamy dane, mamy kontakt i mamy efekt.
+[  10.2-  13.1] To nie tylko aplikacja, to narzędzie do robienia biznesu. Polecam.
+[  13.1-  13.7] Estera Sidor.
+
+TEKST: Cześć, jestem Estera. Jestem project managerem w Blue Cactusie, restauracja z trzydziestoletnią tradycją. Wdrożyliśmy Embargo i goście zaczęli wracać częściej. Mamy dane, mamy kontakt i mamy efekt. To nie tylko aplikacja, to narzędzie do robienia biznesu. Polecam. Estera Sidor. [muzyka]

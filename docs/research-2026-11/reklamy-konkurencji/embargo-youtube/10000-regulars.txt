@@ -1,0 +1,7 @@
+lang=eng
+[   0.2-   6.0] Hey, I'm Rob, the managing director of Mousetale Coffee. We're a specialty coffee business with five sites across London.
+[   6.4-  11.5] Since launching with Embargo, we've increased ATV by 20% across all our sites.
+[  11.8-  17.9] We now have over 10,000 customers on our database who have visited us over 200,000 times.
+[  18.3-  24.8] If you're a coffee shop operator and you want to turn a loyalty card into a revenue driver, speak to my friends at Embargo.
+
+TEKST: Hey, I'm Rob, the managing director of Mousetale Coffee. We're a specialty coffee business with five sites across London. Since launching with Embargo, we've increased ATV by 20% across all our sites. We now have over 10,000 customers on our database who have visited us over 200,000 times. If you're a coffee shop operator and you want to turn a loyalty card into a revenue driver, speak to my friends at Embargo. [upbeat music]

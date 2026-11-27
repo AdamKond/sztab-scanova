@@ -1,0 +1,10 @@
+lang=pol
+[   0.2-   4.9] Cześć, jestem Patrycja i jestem współwłaścicielką sieci piekarni i cukierni Pati.
+[   5.4-   9.1] Obecnie działamy w dwudziestu trzech lokalizacjach na terenie trzech województw.
+[   9.2-  15.7] Wprowadziliśmy Embargo po to, by móc w lepszy sposób komunikować się z naszymi klientami, informować
+[  15.7-  19.5] ich o nowościach, promocjach i akcjach, które organizujemy dla nich.
+[  19.7-  26.0] Embargo to też proste narzędzie, by móc wynagradzać naszych stałych klientów, bo to oni są podstawą naszego
+[  26.0-  32.4] biznesu. Początkowo obawialiśmy się, że to będzie za duża zmiana dla naszych klientów i dla naszych pracowników, jednak
+[  32.5-  38.4] okazało się to strzałem w dziesiątkę. Jeśli prowadzisz piekarnię, cukiernię, kawiarnię, wypróbuj Embargo u siebie.
+
+TEKST: [muzyka] Cześć, jestem Patrycja i jestem współwłaścicielką sieci piekarni i cukierni Pati. Obecnie działamy w dwudziestu trzech lokalizacjach na terenie trzech województw. Wprowadziliśmy Embargo po to, by móc w lepszy sposób komunikować się z naszymi klientami, informować ich o nowościach, promocjach i akcjach, które organizujemy dla nich. Embargo to też proste narzędzie, by móc wynagradzać naszych stałych klientów, bo to oni są podstawą naszego biznesu. Początkowo obawialiśmy się, że to będzie za duża zmiana dla naszych klientów i dla naszych pracowników, jednak okazało się to strzałem w dziesiątkę. Jeśli prowadzisz piekarnię, cukiernię, kawiarnię, wypróbuj Embargo u siebie.

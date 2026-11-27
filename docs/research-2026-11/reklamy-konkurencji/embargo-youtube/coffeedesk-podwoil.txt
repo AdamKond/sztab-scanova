@@ -1,0 +1,23 @@
+lang=pol
+[   0.6-   6.7] Cześć, z tej strony Krzysiek Mika. Jestem Head of Retail w Coffee Desku i pracuję nad
+[   6.7-   9.7] naszymi kawiarniami. Cześć, ja jestem Dominik Kropella.
+[   9.9-  12.8] Jestem project managerem i zajmuję się w kawiarniach marketingiem.
+[  13.2-  19.4] Wprowadzając Embargo, początkowo myśleliśmy, że wykorzystamy to tylko i wyłącznie jako kartę lojalnościową, z której będą korzystać nasi
+[  19.4-  25.7] klienci, a następnie otrzymywać zniżki. Natomiast bardzo szybko, ee, okazało się, że jest to tak naprawdę kropla
+[  25.7-  31.9] w morzu możliwości. Z punktu widzenia danych siedemdziesiąt pięć tysięcy użytkowników było u nas i podbiło
+[  31.9-  38.3] swoje pieczątki. No i przede wszystkim częstotliwość powracając-- powracających klientów jest praktycznie
+[  38.3-  44.8] podwojona. Ee, obecnie kartę Embargo, właściwie cały portal Embargo wykorzystu-wykorzystujemy przede wszystkim, ee,
+[  44.8-  51.1] jako rozbudowany system CRM. Wysyłamy też również, ee, push notification czy różnego rodzaju
+[  51.1-  55.9] inne komunikaty marketingowe do klientów, dzięki czemu możemy być tak naprawdę cały czas z nimi w touchu.
+[  56.2-  62.3] Nowe feature'y pod tytułem delivery pickup, to, że goście, którzy w miastach, którzy mają określoną ilość czasu,
+[  63.0-  69.1] ee, z reguły bardzo krótką, mogą sobie z telefonu zamówić kawę, która czeka na nich na miejscu i już dosłownie tylko
+[  69.1-  75.5] wchodzą i łapią kubek i lecą dalej. Ee, wydaje mi się, jest bardzo fajną odpowiedzią na to, czego potrzebuje
+[  75.5-  81.5] rynek. Wprowadziliśmy Embargo do naszych kawiarni z tego względu, że zależało nam przede wszystkim na tym, żebyśmy my jako nasz
+[  81.6-  87.9] zespół pro-projektowy mogli się skupić na tym, czym, na czym znamy się najbardziej, czyli na najlepszej jakościowo kawie w mieście,
+[  88.9-  92.8] ee, a obsługę systemu karty lojalnościowej zostawić profesjonalistom.
+[  93.1-  99.2] Ee, i też wiemy, jesteśmy przekonani, że sami własnymi rękoma nie bylibyśmy w stanie zbudować
+[  99.3- 103.1] tak profesjonalnego i rozbudowanego narzędzia, jakim jest Embargo.
+[ 103.5- 109.7] Cały nasz wewnętrzny system zniżkowy dla wszystkich pracowników Coffee Desku, a także dla inwestorów
+[ 109.8- 115.5] został wprowadzony również do tego systemu. Embargo jest dla nas czymś na ten moment naprawdę kluczowym.
+
+TEKST: Cześć, z tej strony Krzysiek Mika. Jestem Head of Retail w Coffee Desku i pracuję nad naszymi kawiarniami. Cześć, ja jestem Dominik Kropella. Jestem project managerem i zajmuję się w kawiarniach marketingiem. Wprowadzając Embargo, początkowo myśleliśmy, że wykorzystamy to tylko i wyłącznie jako kartę lojalnościową, z której będą korzystać nasi klienci, a następnie otrzymywać zniżki. Natomiast bardzo szybko, ee, okazało się, że jest to tak naprawdę kropla w morzu możliwości. Z punktu widzenia danych siedemdziesiąt pięć tysięcy użytkowników było u nas i podbiło swoje pieczątki. No i przede wszystkim częstotliwość powracając-- powracających klientów jest praktycznie podwojona. Ee, obecnie kartę Embargo, właściwie cały portal Embargo wykorzystu-wykorzystujemy przede wszystkim, ee, jako rozbudowany system CRM. Wysyłamy też również, ee, push notification czy różnego rodzaju inne komunikaty marketingowe do klientów, dzięki czemu możemy być tak naprawdę cały czas z nimi w touchu. Nowe feature'y pod tytułem delivery pickup, to, że goście, którzy w miastach, którzy mają określoną ilość czasu, ee, z reguły bardzo krótką, mogą sobie z telefonu zamówić kawę, która czeka na nich na miejscu i już dosłownie tylko wchodzą i łapią kubek i lecą dalej. Ee, wydaje mi się, jest bardzo fajną odpowiedzią na to, czego potrzebuje rynek. Wprowadziliśmy Embargo do naszych kawiarni z tego względu, że zależało nam przede wszystkim na tym, żebyśmy my jako nasz zespół pro-projektowy mogli się skupić na tym, czym, na czym znamy się najbardziej, czyli na najlepszej jakościowo kawie w mieście, ee, a obsługę systemu karty lojalnościowej zostawić profesjonalistom. Ee, i też wiemy, jesteśmy przekonani, że sami własnymi rękoma nie bylibyśmy w stanie zbudować tak profesjonalnego i rozbudowanego narzędzia, jakim jest Embargo. Cały nasz wewnętrzny system zniżkowy dla wszystkich pracowników Coffee Desku, a także dla inwestorów został wprowadzony również do tego systemu. Embargo jest dla nas czymś na ten moment naprawdę kluczowym.

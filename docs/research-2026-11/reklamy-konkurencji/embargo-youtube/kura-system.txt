@@ -1,0 +1,11 @@
+lang=pol
+[   0.4-   6.5] Ale ja sobie też myślę, że z tych naszych doświadczeń płynie taka jedna i tej rozmowy dzisiaj
+[   6.5-  12.5] nawet, płynie taka jedna bardzo ważna lekcja i zamknęłabym to w takim zwrocie: spójny
+[  12.6-  18.8] system. I to jest spójny system zarówno dla biznesu, który może się komunikować
+[  18.8-  25.6] w jednym miejscu z klientem, który może zbierać dane na temat klienta i jeszcze jakby lepiej dopasowywać
+[  25.6-  28.4] i produkty, i komunikację do tego, co ten klient oczekuje.
+[  28.8-  35.8] A z drugiej strony spójny system dla klienta, bo on w jednym miejscu ma i newsy, ma możliwość odbiorów, ma możliwość zamówienia
+[  35.8-  39.0] z dostawą, ma możliwość zbierania punktów i odbierania nagród.
+[  39.1-  40.8] To wszystko jest w obrębie jednego systemu.
+
+TEKST: Ale ja sobie też myślę, że z tych naszych doświadczeń płynie taka jedna i tej rozmowy dzisiaj nawet, płynie taka jedna bardzo ważna lekcja i zamknęłabym to w takim zwrocie: spójny system. I to jest spójny system zarówno dla biznesu, który może się komunikować w jednym miejscu z klientem, który może zbierać dane na temat klienta i jeszcze jakby lepiej dopasowywać i produkty, i komunikację do tego, co ten klient oczekuje. A z drugiej strony spójny system dla klienta, bo on w jednym miejscu ma i newsy, ma możliwość odbiorów, ma możliwość zamówienia z dostawą, ma możliwość zbierania punktów i odbierania nagród. To wszystko jest w obrębie jednego systemu.

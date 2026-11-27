@@ -1,0 +1,9 @@
+lang=eng
+[   0.3-   3.3] Hi, I'm Alice. I'm the head of business development at Badiani.
+[   3.5-   9.7] Badiani is a gelato business that is growing with more than 30 shops now around five different countries.
+[  10.1-  16.3] The dream of every growing business is to have one system that is connecting all the dots
+[  16.6-  22.6] with the loyalty system. With Embargo, we can reward all the customer around the world, no matter
+[  22.7-  28.9] where they are and wherever they buy. So community is fundamental for us and for our business, and
+[  28.9-  33.1] with the help of Embargo, this is growing year on year double digit.
+
+TEKST: Hi, I'm Alice. I'm the head of business development at Badiani. Badiani is a gelato business that is growing with more than 30 shops now around five different countries. The dream of every growing business is to have one system that is connecting all the dots with the loyalty system. With Embargo, we can reward all the customer around the world, no matter where they are and wherever they buy. So community is fundamental for us and for our business, and with the help of Embargo, this is growing year on year double digit. [upbeat music]
