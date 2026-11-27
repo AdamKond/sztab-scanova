@@ -64,3 +64,27 @@ Na ekranie: **80 opinii / 1 miesiąc** · **co 2. gość** · **co 3. wraca**. D
 ## 6. Jedna uwaga o liczbach Embargo
 
 „13 tysięcy lojalnych klientów, 60 tysięcy użyć karty, milion złotych" to liczby jednej sieci kebabów z 10+ lokalami przez kilka lat. W reklamie brzmią wielko, ale właściciel jednej kawiarni ich nie przeliczy na siebie. „80 opinii w miesiąc w jednym lokalu" przeliczy w sekundę. Gramy tym, czego oni nie mają: liczbami, które widać na ekranie panelu w trakcie, gdy padają.
+
+## 7. KAGO SUSHI: zdania na jutrzejsze nagranie (bez ram czasowych)
+
+Decyzja Adama (27.11): nagrywamy w Kago Sushi i **nie mówimy, w jakim czasie** liczby się zebrały; mówimy „od startu programu". Liczby Kago z bazy (karty i wizyty na 27.11, opinie z wizytówki na 16.11):
+
+| Zdanie do filmu | Fakt | Uwaga |
+|---|---|---|
+| **„Ponad sto pięćdziesiąt nowych opinii w Google od startu programu."** | 719 → 868 opinii na 16.11 = +149; wizytówka rośnie ok. 1 opinia dziennie | **Jutro rano sprawdź wizytówkę: jeśli pokazuje 869 lub więcej, mówimy „ponad 150". Jeśli mniej, mówimy „prawie 150".** |
+| **„Ocena cztery siedem przy prawie dziewięciuset opiniach."** | 4,7 · 868 | bezpieczne, widać w Google |
+| **„Prawie czterysta gości ma kartę Kago w telefonie."** | 391 kart | „prawie 400", nie „400" |
+| **„Co trzeci gość z kartą już wrócił."** | 141 z 391 kart z 2+ wizytami (36%) | proporcja, nie suma |
+| **„Co druga wizyta w programie to powrót."** | 301 powrotów na 576 wizyt (52%) | najmocniejsza proporcja Kago |
+| **„Czterech na dziesięciu gości z kartą kliknęło „Oceń w Google"."** | 156 kliknięć na 391 kart | słabsze niż Musi (7 na 10), więc raczej nie używać |
+| „Ponad pięćset pięćdziesiąt wizyt z pieczątką." | 576 | suma, tylko jako tło na ekranie panelu |
+
+**Nie mówimy**: „w cztery miesiące", „od lipca", „w miesiąc", „3 lokale" (Kago to jeden lokal), żadnych liczb Musi Sushi w lokalu Kago.
+
+**Jak to brzmi w trzech filmikach (wymiana zdań z dokumentu 04):**
+
+- Filmik 1, hook: „Ponad sto pięćdziesiąt nowych opinii w Google od startu programu. Co trzeci gość z kartą wrócił. Jeden lokal, bez aplikacji." Na ekranie: **+150 opinii** · **co 3. gość wraca** · **ocena 4,7**. Przebitki: „Kago Sushi, Lublin." Przy panelu: „To nie są liczby z reklamy, to panel Kago."
+- Filmik 2, rachunek: „Stu czterdziestu stałych gości razy rachunek dziewięćdziesiąt złotych. Jedna dodatkowa wizyta w miesiącu to ponad dwanaście tysięcy obrotu więcej." (141 × 90 zł = 12 690 zł; średni rachunek Kago w panelu: 90 zł). Potem: „Chodź, zobacz, skąd Kago wie, że co druga wizyta to powrót."
+- Filmik 3, dowody: „Kago od startu programu: ponad sto pięćdziesiąt nowych opinii, ocena cztery siedem, co trzeci gość z kartą wrócił. Dowody są w panelu."
+
+Jeśli właściciel Kago nie chce nazwy w reklamie: te same zdania z „ten lokal", a w kadrze bez szyldu i logo.
