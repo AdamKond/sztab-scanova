@@ -152,3 +152,12 @@ Co było źle i co naprawiono (commit z 27.11):
 Nadal do decyzji Adama: 576 z 1441 adresów to ogólne info@/kontakt@ (normalne dla lokali), ~30 to prywatne Gmaile właścicieli
 (np. rafal.grabowski00@) — piszemy tylko na adresy opublikowane przez lokal. Liczba lokali w danych o wynikach nadal niepodana.
 Wznowienie: `npx tsx scripts/ustaw-maile.ts --start` (rozgrzewka liczy od 22.11, więc limit dzienny będzie już wyższy: 20 + 10/dzień, max 150).
+
+
+## Przebudowa 2026-12-10: personalizacja, priorytet, telefony po mailu
+
+- **Mail #1 = wariant „pytanie”** (przełączone 10.12 `ustaw-maile --wariant=pytanie`): „Dzień dobry,” → pierwsze zdanie pod lokal (`OPENER:` z notatki, inaczej zdanie awaryjne z niszy) → „Jestem z Lublina i prowadzę Scanovę…” (tylko okolice Lublina) → jedna liczba z jednego lokalu (80 opinii w pierwszy miesiąc, co trzeci gość wrócił) → „podesłać minutowy film? odpiszcie KARTA”. Bez linku, <145 słów. Powód: HTML-owa oferta jako pierwszy mail ląduje w „Ofertach” i wygląda jak masówka; 17 wysłanych 23.11 = 0 odpowiedzi. Wariant „oferta” zostaje w ustawieniach (też z openerem i nazwą lokalu w pierwszym akapicie).
+- **Kolejność**: `planBatch` sortuje krok 1 po `priorityScore` (okolice Lublina 40 / region 25 / daleko 10 + nisza + opener + strona + telefon), potem FIFO. Wiersze z `WYKLUCZONY:` nie dostają maila #1 (rozpoczęte wątki dokańczamy).
+- **Telefon 2 dni po mailu**: lokal `wyslany/followup` bez odpowiedzi po 2–10 dniach wchodzi do kolejki `/telefony`; po `zamkniety` (cała sekwencja) też. Wynik „Nie chce” z telefonu = `wypisany` (nie piszemy dalej). Dziennik telefonów w `crm_mail_events` (`kind: telefon`) i w notatce (`TEL:`).
+- **Dane 10.12**: 1441 adresów → 1367 `oczekuje`, 57 `wstrzymany` (48 to sieci/hotele), 15 w sekwencji z listopada, 2 odbicia; 1243 wiersze z numerem telefonu; strony 1149 lokali przeczytane (`docs/research-2026-12/fakty-strony.json`).
+- **Nie zrobione**: oceny i liczby opinii Google (Apify token w `~/.apify/auth.json` nieważny, CLI loguje się z keychaina — `apify call compass/crawler-google-places` zadziała, API przez token nie); druga skrzynka nadawcza; wznowienie wysyłki (decyzja Adama).
