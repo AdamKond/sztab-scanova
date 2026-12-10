@@ -1,6 +1,6 @@
-// Dziś — jedyny ekran, który otwiera się rano. Trzy listy w kolejności, jakiej
-// chciał Adam (2026-10-21): najpierw nowe DM-y (wchodzi i od razu wysyła),
-// potem rozmowy do ruszenia, na końcu follow-upy.
+// Dziś — jedyny ekran, który otwiera się rano. Jedna historia zamiast trzech list:
+// cel (2 klientów do 30.12), co odpowiedziało (rozmowy), do kogo zadzwonić (po mailu),
+// do kogo napisać DM (ze zdaniem pod lokal), co maile robią same.
 
 import Link from "next/link";
 import Topbar from "@/components/shell/Topbar";
@@ -10,21 +10,38 @@ import MetricTile from "@/components/ui/MetricTile";
 import ConversationRow from "@/components/crm/ConversationRow";
 import DmRow from "@/components/baza/DmRow";
 import DmQueue from "@/components/dzis/DmQueue";
+import CallList from "@/components/telefony/CallList";
 import { buttonClass } from "@/components/ui/Button";
 import { requireStaff } from "@/lib/auth";
 import { listDmBlitz, listLeads } from "@/lib/crm/queries";
 import { conversationsDue, isClient, isConversation } from "@/lib/crm/steps";
 import { followupQueue, sentTodayBy, todoQueue, DAILY_DM_LIMIT, FOLLOWUP_AFTER_DAYS } from "@/lib/crm/blitz";
-import { fullDate, warsawDateOf, warsawToday } from "@/lib/crm/dates";
+import { daysBetween, fullDate, warsawDateOf, warsawToday } from "@/lib/crm/dates";
+import { getMailSettings, listMailQueue, todayStats } from "@/lib/crm/mail/queries";
+import { effectiveDailyLimit, mailCounts } from "@/lib/crm/mail/plan";
+import { mailboxInfos } from "@/lib/mail/accounts";
+import { callQueue, callsMadeToday, DAILY_CALL_TARGET } from "@/lib/crm/outreach/calls";
+import { openerOf } from "@/lib/crm/outreach/opener";
+import { linkChannels } from "@/lib/crm/outreach/sequence";
 
 const WEEKDAYS = ["niedziela", "poniedziałek", "wtorek", "środa", "czwartek", "piątek", "sobota"];
 
+/** Cel na najbliższe tygodnie (decyzja Adama 2026-12-10): 2 płacących klientów do końca grudnia. */
+const GOAL = { clients: 2, deadline: "2026-12-30" };
+
 export default async function DzisPage() {
   const user = await requireStaff();
-  const [leads, blitz] = await Promise.all([listLeads(), listDmBlitz()]);
+  const nowDate = new Date();
+  const [leads, blitz, mailRows, mailSettings, mailToday] = await Promise.all([
+    listLeads(),
+    listDmBlitz(),
+    listMailQueue(),
+    getMailSettings(),
+    todayStats(nowDate),
+  ]);
 
-  const now = Date.now();
-  const today = warsawToday();
+  const now = nowDate.getTime();
+  const today = warsawToday(nowDate);
   const email = user.email ?? "";
 
   const due = conversationsDue(leads, today, warsawDateOf);
@@ -33,40 +50,47 @@ export default async function DzisPage() {
   const todo = todoQueue(blitz, now);
   const conversations = leads.filter(isConversation).length;
   const clients = leads.filter(isClient).length;
-  const weekday = WEEKDAYS[new Date(now).getDay()];
+  const paying = leads.filter((l) => l.status === "platny_klient").length;
+  const weekday = WEEKDAYS[nowDate.getDay()];
+  const daysLeft = daysBetween(today, GOAL.deadline);
+
+  const links = linkChannels(mailRows, blitz);
+  const mailSentFor: Record<string, string> = {};
+  for (const [blitzId, m] of links.mailForBlitz) if (m.sent_at) mailSentFor[blitzId] = m.sent_at;
+
+  const calls = callQueue(mailRows, nowDate);
+  const callsToday = callsMadeToday(mailRows, nowDate);
+  const mc = mailCounts(mailRows);
+  const mailLimit = effectiveDailyLimit(mailSettings, today);
+  const mailboxes = mailboxInfos();
+  const personalized = mailRows.filter((r) => r.status === "oczekuje" && openerOf(r.note)).length;
+  const mailState = mailSettings.paused ? "wstrzymane" : mailboxes.length === 0 ? "brak skrzynek" : "wysyłają się same";
 
   return (
     <>
-      <Topbar title="Dziś" subtitle={`${weekday}, ${fullDate(today)}`} />
+      <Topbar title="Dziś" subtitle={`${weekday}, ${fullDate(today)} · do ${fullDate(GOAL.deadline)} zostało ${daysLeft} dni`} />
 
       <div className="anim-in space-y-6">
         <div className="grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
           <MetricTile
-            label="DM-y wysłane dziś"
-            value={`${done.length} / ${DAILY_DM_LIMIT}`}
-            tone={done.length >= DAILY_DM_LIMIT ? "success" : "default"}
-            sub={`${todo.length} w kolejce`}
+            label={`Cel: ${GOAL.clients} płacących klientów`}
+            value={`${paying} / ${GOAL.clients}`}
+            tone={paying >= GOAL.clients ? "success" : daysLeft <= 7 ? "danger" : "accent"}
+            sub={`${clients} pilotów i klientów · ${conversations} rozmów`}
           />
-          <MetricTile label="Follow-upy do wysłania" value={String(followups.length)} tone={followups.length ? "warning" : "default"} />
-          <MetricTile label="Rozmowy do ruszenia" value={String(due.all.length)} tone={due.overdue.length ? "danger" : "default"} sub={`${conversations} aktywnych rozmów`} />
-          <MetricTile label="Piloty i klienci" value={String(clients)} tone={clients ? "success" : "default"} />
+          <MetricTile label="Rozmowy do ruszenia" value={String(due.all.length)} tone={due.overdue.length ? "danger" : due.all.length ? "accent" : "default"} sub={due.overdue.length ? `${due.overdue.length} po terminie` : "odpowiedzi z maili i DM-ów"} />
+          <MetricTile label="Telefony dziś" value={`${callsToday} / ${DAILY_CALL_TARGET}`} tone={callsToday >= DAILY_CALL_TARGET ? "success" : "default"} sub={`${calls.length} w kolejce`} />
+          <MetricTile label="DM-y wysłane dziś" value={`${done.length} / ${DAILY_DM_LIMIT}`} tone={done.length >= DAILY_DM_LIMIT ? "success" : "default"} sub={`${todo.length} w kolejce · ${followups.length} follow-upów`} />
         </div>
 
         <Card>
-          <CardTitle action={<Link href="/baza" className={buttonClass("ghost", "sm")}>Cała Baza →</Link>}>
-            Nowe DM-y na dziś
-          </CardTitle>
-          <DmQueue done={done} todo={todo} now={now} />
-        </Card>
-
-        <Card>
           <CardTitle count={due.all.length} action={<Link href="/rozmowy" className={buttonClass("ghost", "sm")}>Wszystkie rozmowy →</Link>}>
-            Rozmowy do ruszenia
+            1. Odpowiedzi i rozmowy do ruszenia
           </CardTitle>
           {due.all.length === 0 ? (
             <EmptyState
-              title="Nic nie czeka"
-              hint="Gdy ktoś odpisze na DM, kliknij „Odpowiedział” przy lokalu — rozmowa pojawi się tutaj z gotową odpowiedzią."
+              title="Nikt nie czeka na odpowiedź"
+              hint="Odpowiedzi na maile wpadają tu same (cron czyta skrzynki co 15 min). Odpowiedź na DM: kliknij „Odpowiedział” przy lokalu."
             />
           ) : (
             <ul className="-mx-3">
@@ -78,7 +102,23 @@ export default async function DzisPage() {
         </Card>
 
         <Card>
-          <CardTitle count={followups.length}>Follow-upy po {FOLLOWUP_AFTER_DAYS} dniach ciszy</CardTitle>
+          <CardTitle count={calls.length} action={<Link href="/telefony" className={buttonClass("ghost", "sm")}>Cała kolejka →</Link>}>
+            2. Telefony na dziś
+          </CardTitle>
+          <p className="mb-3 text-[13px] text-ink-2">
+            Dzwonimy do lokali, które dostały mail 2–10 dni temu i milczą („dzwonię w sprawie maila”). Najlepiej 10–12 i 14–16.
+            Skrypt po prawej. Wynik zapisz jednym kliknięciem.
+          </p>
+          <CallList queue={calls} limit={DAILY_CALL_TARGET} />
+        </Card>
+
+        <Card>
+          <CardTitle action={<Link href="/baza" className={buttonClass("ghost", "sm")}>Cała Baza →</Link>}>3. DM-y na Instagramie</CardTitle>
+          <DmQueue done={done} todo={todo} now={now} mailSentFor={mailSentFor} />
+        </Card>
+
+        <Card>
+          <CardTitle count={followups.length}>Follow-upy DM po {FOLLOWUP_AFTER_DAYS} dniach ciszy</CardTitle>
           {followups.length === 0 ? (
             <p className="text-[13.5px] text-ink-2">
               Brak. Follow-up wypada automatycznie po {FOLLOWUP_AFTER_DAYS} dniach bez odpowiedzi na pierwszy DM.
@@ -86,10 +126,43 @@ export default async function DzisPage() {
           ) : (
             <ul className="-mx-3 divide-y divide-line/70">
               {followups.map((r) => (
-                <DmRow key={r.id} row={r} now={now} />
+                <DmRow key={r.id} row={r} now={now} mailSentAt={mailSentFor[r.id] ?? null} />
               ))}
             </ul>
           )}
+        </Card>
+
+        <Card>
+          <CardTitle action={<Link href="/maile" className={buttonClass(mailSettings.paused ? "primary" : "ghost", "sm")}>{mailSettings.paused ? "Włącz wysyłkę →" : "Maile →"}</Link>}>
+            4. Maile: {mailState}
+          </CardTitle>
+          <div className="grid grid-cols-2 gap-3 text-[13.5px] md:grid-cols-4">
+            <div>
+              <div className="text-[12px] text-ink-2">Dziś wysłane</div>
+              <div className="tabular text-[20px] font-semibold text-ink">{mailToday.sent} / {mailLimit}</div>
+            </div>
+            <div>
+              <div className="text-[12px] text-ink-2">W kolejce</div>
+              <div className="tabular text-[20px] font-semibold text-ink">{mc.oczekuje}</div>
+              <div className="text-[12px] text-ink-3">{personalized} z własnym pierwszym zdaniem</div>
+            </div>
+            <div>
+              <div className="text-[12px] text-ink-2">W sekwencji</div>
+              <div className="tabular text-[20px] font-semibold text-ink">{mc.wyslany + mc.followup}</div>
+              <div className="text-[12px] text-ink-3">follow-up po {mailSettings.followup_after_days} dn., ostatni po {mailSettings.last_after_days}</div>
+            </div>
+            <div>
+              <div className="text-[12px] text-ink-2">Odpowiedziało</div>
+              <div className={`tabular text-[20px] font-semibold ${mc.odpowiedzial ? "text-success" : "text-ink"}`}>{mc.odpowiedzial}</div>
+              <div className="text-[12px] text-ink-3">{mc.odbil} odbić · {mc.wypisany} nie chce</div>
+            </div>
+          </div>
+          {mailSettings.paused ? (
+            <p className="mt-3 text-[13px] text-warning">
+              Wysyłka jest wstrzymana (od 23.11). Pierwsze zdania pod lokale są gotowe; włączenie to jeden przycisk na ekranie Maile.
+              Odpowiedzi wpadną do sekcji 1., a lokale, które nie odpiszą, po 2 dniach trafią do telefonów.
+            </p>
+          ) : null}
         </Card>
       </div>
     </>

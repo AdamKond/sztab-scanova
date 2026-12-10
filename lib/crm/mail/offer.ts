@@ -8,7 +8,7 @@
 // zostają tekstowe i krótkie (forma „Państwo”, jak w ofercie).
 
 import { OFFER_HTML, OFFER_TEXT } from "./templates/oferta";
-import { shortName, type MailContext } from "./copy";
+import { openerSentence, shortName, type MailContext } from "./copy";
 
 const ORIGINAL_MAILBOX = "scanova.support@gmail.com";
 
@@ -18,6 +18,7 @@ const ORIGINAL_MAILBOX = "scanova.support@gmail.com";
 const CARD_BASE = "https://scanova.tech/assets/cards/mail/";
 const TEMPLATE_CARD_SRC = "https://scanova.tech/assets/cards/karta-scanova.png";
 const TEMPLATE_CARD_ALT = "Karta lojalnościowa Scanova w Apple Wallet: 7 z 10 pieczątek i kod QR do skanowania przy kasie";
+const TEMPLATE_INTRO = "piszemy w sprawie cyfrowej karty lojalnościowej dla Państwa lokalu.";
 const TEMPLATE_CARD_CAPTION =
   "Tak wygląda karta w Apple Wallet lub Google Wallet. Pieczątka nabita przy kasie pojawia się na niej od razu.";
 
@@ -96,6 +97,10 @@ export function offerHtml(ctx: MailContext): string {
     .split(TEMPLATE_CARD_ALT).join(escapeHtml(`Przykładowa karta lojalnościowa ${card.genitive} w Apple Wallet, nagroda: ${card.reward}`))
     .split(TEMPLATE_CARD_CAPTION).join(escapeHtml(cardCaption(card)));
   html = html.split(`>${ORIGINAL_MAILBOX}<`).join(`>${mailbox}<`);
+  // Pierwszy akapit pod lokal: zdanie z researchu (OPENER) + nazwa lokalu zamiast „Państwa lokalu”.
+  html = html
+    .split(TEMPLATE_INTRO)
+    .join(`${escapeHtml(openerSentence(ctx))} ${TEMPLATE_INTRO.replace("dla Państwa lokalu", `dla ${escapeHtml(ctx.name)}`)}`);
   // Stopka z wypisaniem — doklejona na końcu ostatniej komórki (szary tekst jak reszta stopki).
   const footer =
     `<div style="margin-top:14px;font-size:11.5px;line-height:17px;color:rgb(147,160,184)">` +
@@ -109,6 +114,7 @@ export function offerHtml(ctx: MailContext): string {
 export function offerText(ctx: MailContext): string {
   const card = offerCard(ctx.niche, ctx.name);
   let text = OFFER_TEXT.split(ORIGINAL_MAILBOX).join(ctx.senderEmail);
+  text = text.split(TEMPLATE_INTRO).join(`${openerSentence(ctx)} ${TEMPLATE_INTRO.replace("dla Państwa lokalu", `dla ${ctx.name}`)}`);
   text = text.split("14 dni za darmo · 99 zł netto / mies. · 0 aplikacji").join(
     `14 dni za darmo · 99 zł netto / mies. · 0 aplikacji\n\nPrzykładowa karta ${card.genitive} (nagroda: ${card.reward}): ${CARD_BASE}karta-${card.file}.png`,
   );

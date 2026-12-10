@@ -16,6 +16,8 @@ import { getMailRow } from "./mail/queries";
 import { applyUnsubscribe, logMailEvent, promoteMailRow, runMailCron, sendTestMail } from "./mail/run";
 import { parseContactLines, type ParsedContact } from "./mail/parse";
 import { insertContacts } from "./mail/insert";
+import { MAIL_FINAL_STATUSES } from "./mail/types";
+import { CALL_OUTCOME_LABELS, isCallOutcome, withCall, withOpener, type CallLog } from "./outreach/opener";
 
 function revalidate() {
   revalidatePath("/maile");
@@ -246,4 +248,67 @@ export async function checkMailboxes(): Promise<ActionResult> {
   }
   const allOk = results.every((r) => !r.includes("BŁĄD"));
   return allOk ? { ok: true, info: results.join(" · ") } : { error: results.join(" · ") };
+}
+
+// ----------------------------------------------------------------------------
+// Personalizacja i telefony (zapis w notatce — patrz lib/crm/outreach/opener.ts)
+// ----------------------------------------------------------------------------
+
+/** Ręczna poprawka pierwszego zdania pod lokal (puste = usuń, wróci zdanie awaryjne z niszy). */
+export async function setMailOpener(id: string, formData: FormData): Promise<ActionResult> {
+  await guardStaffAction();
+  const row = await getMailRow(id);
+  if (!row) return { error: "Nie ma takiego wpisu." };
+  const opener = text(formData, "opener", 300);
+  const db = getServiceClient();
+  const { error } = await db.from("crm_mail_queue").update({ note: withOpener(row.note, opener) }).eq("id", id);
+  if (error) return { error: `Nie udało się zapisać: ${error.message}` };
+  revalidate();
+  revalidatePath("/telefony");
+  return { ok: true, info: opener ? "Zapisano pierwsze zdanie" : "Usunięto, wróci zdanie z niszy" };
+}
+
+/**
+ * Wynik telefonu. "zainteresowany" otwiera rozmowę w Rozmowach (źródło: telefon),
+ * "nie" wypisuje adres także z maili (nie piszemy do kogoś, kto odmówił głosem),
+ * "oddzwonić" wraca do kolejki w podanym dniu.
+ */
+export async function logCall(id: string, formData: FormData): Promise<ActionResult> {
+  const user = await guardStaffAction();
+  const row = await getMailRow(id);
+  if (!row) return { error: "Nie ma takiego wpisu." };
+  const outcome = formData.get("outcome");
+  if (!isCallOutcome(outcome)) return { error: "Nieznany wynik rozmowy." };
+  const dueRaw = formData.get("due");
+  const due = typeof dueRaw === "string" && /^\d{4}-\d{2}-\d{2}$/.test(dueRaw) ? dueRaw : null;
+  if (outcome === "oddzwonic" && !due) return { error: "Podaj dzień, kiedy oddzwonić." };
+  const by = user.email!.toLowerCase();
+  const log: CallLog = { at: new Date().toISOString(), outcome, by, due: outcome === "oddzwonic" ? due : null, note: text(formData, "note", 300) };
+  const db = getServiceClient();
+  const patch: Record<string, unknown> = { note: withCall(row.note, log) };
+  if (outcome === "nie" && !MAIL_FINAL_STATUSES.includes(row.status)) {
+    patch.status = "wypisany";
+    patch.unsubscribed_at = log.at;
+  }
+  const { error } = await db.from("crm_mail_queue").update(patch).eq("id", id);
+  if (error) return { error: `Nie udało się zapisać: ${error.message}` };
+  await logMailEvent({ queue_id: id, email: row.email, kind: "telefon", step: row.step, mailbox: null, detail: `${CALL_OUTCOME_LABELS[outcome]}${log.note ? `: ${log.note}` : ""} (${by})` });
+
+  let leadId: string | undefined;
+  if (outcome === "zainteresowany") {
+    try {
+      const r = await promoteMailRow({ ...row, note: patch.note as string }, by, `Telefon: zainteresowany.${log.note ? ` ${log.note}` : ""}`, "telefon");
+      leadId = r.leadId;
+      await db
+        .from("crm_leads")
+        .update({ next_action: "Wysłać film i umówić 10-minutowe demo", next_action_at: null })
+        .eq("id", leadId);
+    } catch (err) {
+      return { error: err instanceof Error ? err.message : String(err) };
+    }
+  }
+  revalidate();
+  revalidatePath("/telefony");
+  revalidatePath("/rozmowy");
+  return { ok: true, id: leadId, info: outcome === "zainteresowany" ? "Rozmowa otwarta w Rozmowach" : CALL_OUTCOME_LABELS[outcome] };
 }

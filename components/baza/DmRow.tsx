@@ -15,6 +15,7 @@ import { copySync, copyToClipboard } from "@/components/crm/CopyTextButton";
 import {
   blitzStage,
   firstDmText,
+  hasOwnHook,
   followupDmText,
   senderInitial,
   STAGE_LABELS,
@@ -36,9 +37,12 @@ export default function DmRow({
   now,
   showStage = false,
   allowRemove = false,
+  mailSentAt = null,
 }: {
   row: CrmDmBlitz;
   now: number;
+  /** Lokal dostał od nas już mail (kolejka Maili) — DM nawiązuje do maila. */
+  mailSentAt?: string | null;
   /** W Bazie pokazujemy etap; na Dziś sekcja już o nim mówi. */
   showStage?: boolean;
   allowRemove?: boolean;
@@ -59,7 +63,8 @@ export default function DmRow({
 
   const stage = blitzStage(local, now);
   const followupMode = stage === "followup_due" || stage === "followed_up";
-  const text = followupMode ? followupDmText() : firstDmText(local);
+  const text = followupMode ? followupDmText() : firstDmText(local, mailSentAt, new Date(now));
+  const personal = hasOwnHook(local);
   const sent = local.sent_at !== null;
   const followedUp = local.followup_sent_at !== null;
   const igUrl = `https://instagram.com/${local.instagram}`;
@@ -206,7 +211,14 @@ export default function DmRow({
               </span>
             ) : null}
             {followedUp && local.followup_sent_at ? ` · follow-up ${shortDateTime(local.followup_sent_at)}` : ""}
+            {mailSentAt ? <span className="text-accent"> · dostał mail {shortDateTime(mailSentAt)}</span> : ""}
           </div>
+          {!followupMode && !local.lead_id ? (
+            <p className={`mt-0.5 truncate text-[12.5px] ${personal ? "text-ink" : "text-ink-3"}`} title={text.split("\n\n")[0]}>
+              „{text.split("\n\n")[0].replace(/^Cześć! 👋 /, "")}”
+              {!personal && !mailSentAt ? <span className="text-ink-3"> (zdanie z niszy)</span> : null}
+            </p>
+          ) : null}
 
           <div className="mt-2 flex flex-wrap items-center gap-1.5">
             {local.lead_id ? (

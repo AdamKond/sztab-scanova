@@ -75,7 +75,7 @@ describe("treści maili", () => {
   it("mail #1 (pytanie) jest krótki, bez linku, z nazwą lokalu i słowem KARTA", () => {
     const t = firstMailAsk(ctx);
     const body = t.split("Jeśli nie chcecie")[0];
-    expect(wordCount(body)).toBeLessThan(120);
+    expect(wordCount(body)).toBeLessThan(145);
     expect(body).not.toMatch(/https?:\/\//);
     expect(t).toContain("Pizzeria Rykowisko");
     expect(t).toContain("„KARTA”");

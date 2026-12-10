@@ -110,6 +110,7 @@ export type MailEventKind =
   | "wypisanie"
   | "skarga"
   | "cron"
+  | "telefon"
   | "test";
 
 export interface CrmMailEvent {

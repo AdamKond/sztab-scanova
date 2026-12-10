@@ -9,6 +9,8 @@ import { buttonClass } from "@/components/ui/Button";
 import { MAIL_STATUS_LABELS, type CrmMailRow } from "@/lib/crm/mail/types";
 import { markMailReplied, removeMailContact, retryMail, setMailHold, unsubscribeMail } from "@/lib/crm/mail-actions";
 import { shortDateTime } from "@/lib/crm/dates";
+import { callState, excludedReasonOf, openerOf } from "@/lib/crm/outreach/opener";
+import { CALL_OUTCOME_LABELS } from "@/lib/crm/outreach/opener";
 
 const TONE: Record<CrmMailRow["status"], "neutral" | "accent" | "success" | "danger" | "warning"> = {
   oczekuje: "neutral",
@@ -44,6 +46,9 @@ export default function MailRow({ row }: { row: CrmMailRow }) {
   }
 
   const active = row.status === "oczekuje" || row.status === "wyslany" || row.status === "followup" || row.status === "blad";
+  const opener = openerOf(row.note);
+  const excluded = excludedReasonOf(row.note);
+  const call = callState(row.note);
   const timeline = [
     row.sent_at ? `#1 ${shortDateTime(row.sent_at)}` : null,
     row.step2_at ? `#2 ${shortDateTime(row.step2_at)}` : null,
@@ -73,7 +78,10 @@ export default function MailRow({ row }: { row: CrmMailRow }) {
             <span className="truncate text-[15px] font-semibold text-ink">{row.name}</span>
             <Badge tone={TONE[row.status]}>{MAIL_STATUS_LABELS[row.status]}</Badge>
             {row.niche !== "restauracja" ? <span className="text-[12px] text-ink-3">{row.niche}</span> : null}
+            {excluded ? <Badge tone="warning">wykluczony: {excluded}</Badge> : null}
+            {call.last ? <Badge tone={call.last.outcome === "zainteresowany" ? "success" : "neutral"}>tel: {CALL_OUTCOME_LABELS[call.last.outcome]}</Badge> : null}
           </div>
+          {opener ? <p className="mt-0.5 truncate text-[12.5px] text-ink" title={opener}>„{opener}”</p> : null}
           <div className="mt-0.5 truncate text-[13px] text-ink-2">
             <span className="select-all">{row.email}</span>
             {row.city ? ` · ${row.city}` : ""}

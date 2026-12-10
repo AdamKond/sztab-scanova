@@ -118,7 +118,13 @@ export default async function RozmowaPage({ params }: { params: Promise<{ id: st
 
           <Card>
             <CardTitle>Gotowe odpowiedzi</CardTitle>
-            <ReplyKit />
+            <ReplyKit channel={lead.source === "email" || lead.source === "telefon" ? "mail" : "dm"} />
+            {lead.email ? (
+              <p className="mt-3 text-[12.5px] text-ink-3">
+                Odpowiedź mailem: <a className="select-all text-accent" href={`mailto:${lead.email}`}>{lead.email}</a>
+                {" "}(odpisz w tym samym wątku, z tej skrzynki, z której poszedł mail).
+              </p>
+            ) : null}
             {blitz?.sent_at ? (
               <p className="mt-3 text-[12.5px] text-ink-3">
                 Pierwszy DM poszedł {shortDateTime(blitz.sent_at)}

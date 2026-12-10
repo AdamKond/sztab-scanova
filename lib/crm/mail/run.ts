@@ -17,6 +17,7 @@ import { classify, fromAddress } from "./inbox";
 import { firstSubjectFor, renderMail, type MailContext } from "./copy";
 import { planBatch, type PlannedSend } from "./plan";
 import { getMailSettings, listMailActionable, processedIncomingIds, todayStats } from "./queries";
+import { openerOf } from "../outreach/opener";
 import type { CrmMailRow, MailEventKind } from "./types";
 
 const SYSTEM_BY = "cron@maile";
@@ -48,6 +49,7 @@ function contextFor(row: CrmMailRow, account: MailAccount): MailContext {
     name: row.name,
     city: row.city,
     niche: row.niche,
+    opener: openerOf(row.note),
     senderName: account.name,
     senderEmail: account.email,
     phone: signaturePhone(),
@@ -177,7 +179,13 @@ export interface InboxSummary {
 }
 
 /** Awans odpowiedzi mailowej do Rozmów (jak promoteBlitzRow dla DM). */
-export async function promoteMailRow(row: CrmMailRow, by: string, note: string): Promise<{ leadId: string; created: boolean }> {
+export async function promoteMailRow(
+  row: CrmMailRow,
+  by: string,
+  note: string,
+  channel: "email" | "telefon" = "email",
+): Promise<{ leadId: string; created: boolean }> {
+  const sourceDetail = channel === "telefon" ? "zainteresowany po telefonie" : "odpowiedź na zimny mail";
   const db = getServiceClient();
   if (row.lead_id) return { leadId: row.lead_id, created: false };
 
@@ -202,11 +210,12 @@ export async function promoteMailRow(row: CrmMailRow, by: string, note: string):
     const { error } = await db
       .from("crm_leads")
       .update({
-        status: "proba_kontaktu",
-        source: "email",
-        source_detail: "odpowiedź na zimny mail",
+        status: channel === "telefon" ? "kontakt_zdecydentem" : "proba_kontaktu",
+        source: channel,
+        source_detail: sourceDetail,
         campaign: row.campaign,
         email: existing.email ?? row.email,
+        phone: existing.phone ?? row.phone,
         owner: existing.owner ?? by,
         next_action: REPLIED_NEXT_ACTION,
         next_action_at: null,
@@ -225,10 +234,10 @@ export async function promoteMailRow(row: CrmMailRow, by: string, note: string):
         www: row.www,
         phone: row.phone,
         instagram: row.instagram,
-        source: "email",
-        source_detail: "odpowiedź na zimny mail",
+        source: channel,
+        source_detail: sourceDetail,
         campaign: row.campaign,
-        status: "proba_kontaktu",
+        status: channel === "telefon" ? "kontakt_zdecydentem" : "proba_kontaktu",
         priority: "B",
         owner: by,
         next_action: REPLIED_NEXT_ACTION,
@@ -242,7 +251,7 @@ export async function promoteMailRow(row: CrmMailRow, by: string, note: string):
 
   await db.from("crm_activities").insert({
     lead_id: leadId,
-    type: "email",
+    type: channel,
     outcome: "zainteresowany",
     note,
     created_by: by,
@@ -418,7 +427,7 @@ export async function runMailCron(now: Date = new Date()): Promise<{ inbox: Inbo
 }
 
 /** Mail testowy (krok 1) na własny adres — sprawdzenie treści i dostarczalności. */
-export async function sendTestMail(to: string, sample: Pick<CrmMailRow, "name" | "city" | "niche">): Promise<{ ok: boolean; error?: string; dryRun?: boolean; subject: string }> {
+export async function sendTestMail(to: string, sample: Pick<CrmMailRow, "name" | "city" | "niche"> & { opener?: string | null }): Promise<{ ok: boolean; error?: string; dryRun?: boolean; subject: string }> {
   const settings = await getMailSettings();
   const account = loadMailAccounts()[0];
   if (!account) return { ok: false, error: "Brak skrzynek w MAIL_ACCOUNTS.", subject: "" };
@@ -426,6 +435,7 @@ export async function sendTestMail(to: string, sample: Pick<CrmMailRow, "name" |
     name: sample.name,
     city: sample.city,
     niche: sample.niche,
+    opener: sample.opener ?? null,
     senderName: account.name,
     senderEmail: account.email,
     phone: signaturePhone(),

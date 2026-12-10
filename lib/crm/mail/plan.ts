@@ -15,6 +15,8 @@
 
 import { addDays, daysBetween, warsawDateOf } from "../dates";
 import type { CrmMailRow, CrmMailSettings, MailboxInfo } from "./types";
+import { excludedReasonOf } from "../outreach/opener";
+import { priorityScore } from "../outreach/score";
 
 const WARSAW_TZ = "Europe/Warsaw";
 
@@ -140,15 +142,18 @@ export function planBatch(input: PlanInput): PlannedSend[] {
   }
   const domainsUsed = new Set(input.domainsToday);
 
-  const candidates: { row: CrmMailRow; step: PlannedStep; sortKey: string }[] = [];
+  const candidates: { row: CrmMailRow; step: PlannedStep; sortKey: string; score: number }[] = [];
   for (const row of input.rows) {
     const step = dueStep(row, settings, today);
     if (!step) continue;
-    // Krok 1 sortujemy po created_at (FIFO), follow-upy po sent_at (najdłużej czekające pierwsze).
+    // Wykluczeni (sieci, hotele — scripts/wyklucz.ts) nie dostają maila #1; rozpoczęte wątki kończymy.
+    if (step === 1 && excludedReasonOf(row.note)) continue;
+    // Krok 1: najpierw najlepiej pasujące lokale (outreach/score.ts: okolice Lublina, nisze o częstych
+    // wizytach, własny opener), potem FIFO. Follow-upy po sent_at (najdłużej czekające pierwsze).
     const sortKey = step === 1 ? row.created_at : row.sent_at ?? row.created_at;
-    candidates.push({ row, step, sortKey });
+    candidates.push({ row, step, sortKey, score: step === 1 ? priorityScore(row) : 0 });
   }
-  candidates.sort((a, b) => b.step - a.step || a.sortKey.localeCompare(b.sortKey) || a.row.id.localeCompare(b.row.id));
+  candidates.sort((a, b) => b.step - a.step || b.score - a.score || a.sortKey.localeCompare(b.sortKey) || a.row.id.localeCompare(b.row.id));
 
   const planned: PlannedSend[] = [];
   for (const c of candidates) {

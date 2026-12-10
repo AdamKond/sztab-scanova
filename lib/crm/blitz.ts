@@ -3,7 +3,8 @@
 // Bez "server-only": grupowanie, etapy i kolejkę liczy też client component
 // (optymistyczne odhaczanie), więc kod musi być czystą funkcją bez bazy.
 
-import { firstDm, followupDm } from "./dm-copy";
+import { dmAfterMail, firstDm, followupDm } from "./dm-copy";
+import { whenLabel } from "./outreach/sequence";
 
 export type CrmDmBlitz = {
   id: string;
@@ -74,8 +75,8 @@ export function blitzCounts(rows: CrmDmBlitz[], nowMs: number): Record<BlitzStag
   return counts;
 }
 
-/** Prefiks w dm_text oznaczający hook z researchu. Od 2026-10-21 NIE wchodzi do DM-a
- * (wszyscy dostają ten sam tekst) — zostaje w Bazie jako notatka o lokalu. */
+/** Prefiks w dm_text oznaczający pierwsze zdanie z researchu — od 2026-12-10 ZNOWU wchodzi do DM-a
+ * (decyzja Adama: outreach spersonalizowany pod każdy lokal). */
 export const HOOK_PREFIX = "HOOK:";
 
 export function customHookOf(row: Pick<CrmDmBlitz, "dm_text">): string | null {
@@ -83,9 +84,19 @@ export function customHookOf(row: Pick<CrmDmBlitz, "dm_text">): string | null {
   return t.startsWith(HOOK_PREFIX) ? t.slice(HOOK_PREFIX.length).trim() || null : null;
 }
 
-/** Tekst pierwszego DM-a: jeden wspólny dla wszystkich lokali (patrz COLD_DM). */
-export function firstDmText(_row?: Pick<CrmDmBlitz, "niche" | "dm_text">): string {
-  return firstDm();
+/** Czy lokal ma własne pierwsze zdanie (a nie awaryjne z niszy). */
+export function hasOwnHook(row: Pick<CrmDmBlitz, "dm_text">): boolean {
+  return customHookOf(row) !== null;
+}
+
+/**
+ * Tekst pierwszego DM-a: „Cześć! 👋” + zdanie pod lokal (HOOK z Bazy albo awaryjne z niszy) + wspólna część.
+ * Gdy lokal dostał już od nas mail (mailSentAt), DM nawiązuje do maila zamiast powtarzać całą treść.
+ */
+export function firstDmText(row?: Pick<CrmDmBlitz, "niche" | "dm_text">, mailSentAt?: string | null, now: Date = new Date()): string {
+  const hook = row ? customHookOf(row) : null;
+  if (mailSentAt) return dmAfterMail(whenLabel(mailSentAt, now), hook);
+  return firstDm(row?.niche, hook);
 }
 
 export function followupDmText(): string {

@@ -22,7 +22,18 @@ import {
 
 const STEP = 30;
 
-export default function DmQueue({ done, todo, now }: { done: CrmDmBlitz[]; todo: CrmDmBlitz[]; now: number }) {
+export default function DmQueue({
+  done,
+  todo,
+  now,
+  mailSentFor = {},
+}: {
+  done: CrmDmBlitz[];
+  todo: CrmDmBlitz[];
+  now: number;
+  /** id lokalu w Bazie → data maila #1 z kolejki Maili (ten sam lokal w dwóch kanałach). */
+  mailSentFor?: Record<string, string>;
+}) {
   const [niche, setNiche] = useState<string | null>(null);
   const [city, setCity] = useState<string | null>(null);
   const [extra, setExtra] = useState(0);
@@ -110,7 +121,7 @@ export default function DmQueue({ done, todo, now }: { done: CrmDmBlitz[]; todo:
       ) : (
         <ul className="-mx-3 divide-y divide-line/70">
           {next.map((r) => (
-            <DmRow key={r.id} row={r} now={now} />
+            <DmRow key={r.id} row={r} now={now} mailSentAt={mailSentFor[r.id] ?? null} />
           ))}
         </ul>
       )}
@@ -138,7 +149,7 @@ export default function DmQueue({ done, todo, now }: { done: CrmDmBlitz[]; todo:
           </p>
           <ul className="-mx-3 divide-y divide-line/70">
             {done.map((r) => (
-              <DmRow key={r.id} row={r} now={now} />
+              <DmRow key={r.id} row={r} now={now} mailSentAt={mailSentFor[r.id] ?? null} />
             ))}
           </ul>
         </section>
@@ -146,7 +157,8 @@ export default function DmQueue({ done, todo, now }: { done: CrmDmBlitz[]; todo:
 
       <p className="mt-4 text-[12.5px] text-ink-3">
         Bezpiecznie: ok. {DAILY_DM_LIMIT} DM-ów dziennie z jednego konta, rozłożonych na cały dzień — za dużo naraz
-        i Instagram blokuje pisanie na tydzień. Pierwsza wiadomość bez linku.
+        i Instagram blokuje pisanie na tydzień. Pierwsza wiadomość bez linku. Każdy DM zaczyna się zdaniem pod ten lokal
+        (z researchu w Bazie); lokal, który dostał już mail, dostaje krótszy DM nawiązujący do maila.
       </p>
     </div>
   );

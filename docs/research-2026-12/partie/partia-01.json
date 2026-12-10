@@ -1,0 +1,1361 @@
+[
+ {
+  "id": "78fdce81-6897-4c69-b230-9f8dd044ea58",
+  "nazwa": "Parmezan Bistro",
+  "miasto": "Lublin",
+  "branza": "pizza",
+  "www": "https://parmezanbistro.pl",
+  "notatka_osm": "restaurant, kuchnia burger;coffee_shop;italian_pizza;pasta;pizza;tea, tel +48572993454",
+  "tytul": "Parmezan Bistro - Dostawa, Odbiór osobisty, Rezerwacje",
+  "opis": "Parmezan Bistro - Dostawa, Odbiór osobisty, Rezerwacje. Bolesława Sekutowicza 35, 20-153 Lublin, Poland",
+  "naglowki": [],
+  "tekst": "Parmezan Bistro - Dostawa, Odbiór osobisty, Rezerwacje Używamy plików cookie w celu zapewnienia najlepszej jakości korzystania z naszych usług. Używamy plików cookie i podobnych technologii do zapewnienia funkcjonalności strony internetowej, analityki oraz personalizacji reklam. Pliki cookie i identyfikatory reklamowe mogą być wykorzystywane do reklam spersonalizowanych i niespersonalizowanych. Więcej informacji znajduje się w naszej Polityka Plików Cookie . Zarządzaj Tylko niezbędne Akceptuj",
+  "sygnaly": [
+   "dowoz",
+   "rezerwacje",
+   "nagrody"
+  ]
+ },
+ {
+  "id": "815ea68e-b2b3-4746-a357-b2d8d34c027e",
+  "nazwa": "Pizzeria La Strega",
+  "miasto": "Lublin",
+  "branza": "pizza",
+  "www": "https://www.lastrega.pl",
+  "notatka_osm": "restaurant, kuchnia pizza, tel +4881 526 55 22",
+  "tytul": "La Strega - Zamów z Dostawą",
+  "opis": "La Strega - Pizzeria Lublin",
+  "naglowki": [
+   "Poznaj naszą pizzę",
+   "Prawdziwa pizza w Lublinie",
+   "Zamów wygodnie - do domu, do biura, z dowozem lub odbiorem",
+   "O nas",
+   "Historia",
+   "Godziny otwarcia"
+  ],
+  "tekst": "La Strega - Zamów z Dostawą Strona Głowna O nas Menu Promocje Galeria Rezerwacja Kontakt Poznaj naszą pizzę Złóż zamówienie Prawdziwa pizza w Lublinie Złóż zamówienie Zamów wygodnie - do domu, do biura, z dowozem lub odbiorem Złóż zamówienie Zakochaj się w specjałach naszej kuchni O nas Nasza Pizzeria istnieje od 2002r. i jest jedną z pierwszych Pizzeri na osiedlu Czuby. Historia W naszym menu znajdziecie Państwo pyszną, ręcznie wyrabianą - włoską pizzę. Opracowana i niezmienna od lat receptura ",
+  "sygnaly": [
+   "dowoz",
+   "rezerwacje",
+   "nagrody",
+   "rodzinna-tradycja",
+   "ogrod-taras",
+   "promocje"
+  ]
+ },
+ {
+  "id": "385e9673-46ef-4967-908f-ac84db2ef444",
+  "nazwa": "Salsa",
+  "miasto": "Lublin",
+  "branza": "pizza",
+  "www": "https://www.pizza-salsa.pl",
+  "notatka_osm": "restaurant, kuchnia pizza, tel +48 81 526 38 88",
+  "tytul": "Pizzeria Salsa Lublin | Pyszna Pizza z Dostawą w Lublinie",
+  "opis": "Pizzeria Salsa Lublin – najlepsza pizza, kebab, burgery, zapiekanki, sałatki i nowość – panuozzo! Szybka dostawa na terenie całego Lublina. Zamów online i ciesz się wyjątkowym smakiem!",
+  "naglowki": [
+   "Salsa Lublin: Pizza, Kebeb, Sałatki, Burgery !!",
+   "Promocje w pizzerii z Lublina",
+   "Pizza włoska - Lublin zaprasza",
+   "Pizza z dostawą na czas",
+   "Zamów telefonicznie: 883 987 183 | 81 526 38 88",
+   "Opinie klientów"
+  ],
+  "tekst": "Pizzeria Salsa Lublin | Pyszna Pizza z Dostawą w Lublinie Przejdź do głównej zawartości Zamów online Do prawidłowego działania strony wymagane są sessionStorage oraz localStorage . Czy korzystasz z trybu przeglądania prywatnego? Korzystasz z przestarzałej przeglądarki . Prosimy zaktualizować przeglądarkę w celu bezproblemowego korzystania ze strony. Salsa Lublin Start Opinie Alergeny Kebab z dowozem Obiady Lublin Jedzenie Lublin Pizza na telefon Pizza Sławinek Pizza Kalinowszczyzna Pizza Felin P",
+  "sygnaly": [
+   "ma-program-lojalnosciowy",
+   "dowoz",
+   "rezerwacje",
+   "sniadania",
+   "nagrody",
+   "rodzinna-tradycja",
+   "promocje"
+  ]
+ },
+ {
+  "id": "e7b98590-1f4b-4352-8730-0497816519f3",
+  "nazwa": "Między Słowami",
+  "miasto": "Lublin",
+  "branza": "kawiarnia",
+  "www": "http://www.miedzy-slowami.com.pl/",
+  "notatka_osm": "cafe",
+  "tytul": "Między Słowami | Księgarnia, kawiarnia Lublin",
+  "naglowki": [
+   "Księgarnia & Kawiarnia",
+   "Witamy w naszym świecie",
+   "W naszej ofercie",
+   "Księgarnia",
+   "Kawiarnia",
+   "Tak wyglądają nasze wnętrza"
+  ],
+  "tekst": "Między Słowami | Księgarnia, kawiarnia Lublin Strona główna O nas Aktualności Księgarnia Kawiarnia Galeria ulica Rybna Kontakt Zaznacz stronę Księgarnia & Kawiarnia Między Słowami to wyjątkowe miejsce na lubelskim Starym Mieście. Klimatyczne i niepowtarzalne. Nasze regały uginają się pod dużą ilością dobrej literatury, nasz kredens kryje aromatyczne kawy i herbaty, mamy dla Was również pyszne desery i wspaniałą czekoladę na gorąco. Rybna 4/5, 20-114 Lublin e-mail: kontakt@miedzy-slowami.com.pl t",
+  "sygnaly": [
+   "ogrod-taras",
+   "promocje"
+  ]
+ },
+ {
+  "id": "25e870df-e105-4769-ba75-e835a515d72e",
+  "nazwa": "Może",
+  "miasto": "Lublin",
+  "branza": "pizza",
+  "www": "https://mozelublin.pl",
+  "notatka_osm": "restaurant, kuchnia pizza;burger;fish_and_chips, tel +48 881 252 825",
+  "tytul": "Strona główna - Restauracja MOŻE Lublin",
+  "opis": "Restauracja znajdująca się nad Zalewem Zemborzyckim (potocznie zwanym lubelskim morzem), tuż obok rozległego kompleksu Wakepark Lublin.",
+  "naglowki": [
+   "Może…",
+   "Dania główne",
+   "Szef Kuchni poleca"
+  ],
+  "tekst": "- Restauracja MOŻE Lublin Strona główna Aktualności Owoce Moża Warsztaty Pizzy Menu Kontakt Strona główna Aktualności Owoce Moża Warsztaty Pizzy Kontakt Może – Restauracja znajdująca się nad Zalewem Zemborzyckim (potocznie zwanym lubelskim morzem), tuż obok rozległego kompleksu Wakepark Lublin . Może… …wyjątkowy obiad we wnętrzu naszej Restauracji? …drink o zachodzie słońca na przeszklonym tarasie tuż na wodzie? …grill lub pizza pod przestronną altaną z widokiem na Zalew Zemborzycki? U nas opcji",
+  "sygnaly": [
+   "rezerwacje",
+   "ogrod-taras"
+  ]
+ },
+ {
+  "id": "4c0ce1be-38c1-4a54-8a0a-ce9b2b0d9082",
+  "nazwa": "Robimy Pizzę",
+  "miasto": "Lublin",
+  "branza": "pizza",
+  "www": "https://robimypizze.pl",
+  "notatka_osm": "restaurant, kuchnia pizza",
+  "tytul": "ROBIMYPIZZE",
+  "opis": "Robimy Pizzę - Lublin. Pizza 33cm, Pizza Premium 33cm, Sosy i oliwy. Zamów z dowozem lub odbiorem własnym.",
+  "naglowki": [
+   "ROBIMYPIZZE - Robimy Pizzę - Lublin",
+   "Zestawy",
+   "Zestaw 2x pizza",
+   "Pizza 33cm",
+   "1. U STUDENTA",
+   "2. U BREJDAKA"
+  ],
+  "tekst": "ROBIMYPIZZE ROBIMYPIZZE - Robimy Pizzę - Lublin menu Kontakt Zestawy 1 Pizza 33cm 21 Pizza Premium 33cm 3 Sosy i oliwy 6 Zestawy 1 Pizza 33cm 21 Pizza Premium 33cm 3 Sosy i oliwy 6 Zestawy Zestaw 2x pizza 2x pizza 69 zł (bez pizz premium) 69.00 zł Pizza 33cm 1. U STUDENTA Sos pomidorowy / mozzarella / czosnek / bazylia 29,00 zł 2. U BREJDAKA Sos pomidorowy / mozzarella / salami napoli 31,00 zł 3. W GARAŻU Sos pomidorowy / mozzarella / szynka / pieczarki 32,00 zł 4. W MEKSYKU Sos pomidorowy / moz",
+  "sygnaly": [
+   "dowoz"
+  ]
+ },
+ {
+  "id": "212cf58a-66fc-4c18-ab19-b7561509e44c",
+  "nazwa": "Smart Pizza Delivery",
+  "miasto": "Lublin",
+  "branza": "pizza",
+  "www": "http://smartpizza.pl/",
+  "notatka_osm": "fast_food, kuchnia pizza, tel +48 570 913 313",
+  "tytul": "Smart Pizza - Prawdopodobnie najlepsza pizza w Lublinie | Skosztuj oryginalnej Włoskiej kuchni, która zachwyci Ciebie i twoich najbliższych",
+  "naglowki": [
+   "Zamów ONLINE !!!",
+   "Złóż zamówienie ON-LINE&gt;",
+   "Nowości",
+   "Smart Pizza Delivery zaprasza!"
+  ],
+  "tekst": "Smart Pizza - Prawdopodobnie najlepsza pizza w Lublinie | Skosztuj oryginalnej Włoskiej kuchni, która zachwyci Ciebie i twoich najbliższych zadzwoń - 81 527 70 77, 81 532 81 81 lub zamów online teraz to nie tylko pizza, zobacz co dla Ciebie przygotowaliśmy! Strona główna Nasze menu > Pizza > Sałatki > Burrito > Makarony / Dania > Napoje Promocje Dostawa Zamów ONLINE Kontakt W naszym menu każdy znajdzie coś dla siebie! Pizza, sałatki, burrito, makarony oraz inne dania obiadowe. Zobacz jakie promo",
+  "sygnaly": [
+   "dowoz",
+   "nagrody",
+   "promocje"
+  ]
+ },
+ {
+  "id": "15ea9cea-3bd9-4e08-8166-55402cae156b",
+  "nazwa": "Stół i wół",
+  "miasto": "Lublin",
+  "branza": "burgery",
+  "www": "https://www.stoliwol.pl/",
+  "notatka_osm": "restaurant, kuchnia burger;steak_house, tel +48 81 5655555",
+  "tytul": "Stół i Wół",
+  "opis": "Najlepsze w Lublinie sezonowane steki i burgery z grilla węglowego.",
+  "naglowki": [
+   "Siądźmy Bliżej",
+   "STÓŁ I WÓŁ LUBLIN. SEZONOWANE STEKI i BURGERY Z GRILLA, PIZZA I PASTA OD 2014 ROKU.",
+   "STEKI",
+   "BURGERY",
+   "PASTA",
+   "PIZZA"
+  ],
+  "tekst": "Stół i Wół 0 Skip to Content Witamy Menu Rezerwacje Dostawa Imprezy Nasze restauracje English Rezerwacje Open Menu Close Menu English Rezerwacje Witamy Menu Rezerwacje Dostawa Imprezy Nasze restauracje Open Menu Close Menu Witamy Menu Rezerwacje Dostawa Imprezy Nasze restauracje English Back Rezerwacje Siądźmy Bliżej Wigilia firmowa Zobacz Menu STÓŁ I WÓŁ LUBLIN. SEZONOWANE STEKI i BURGERY Z GRILLA, PIZZA I PASTA OD 2014 ROKU. Jesteśmy z Wami w Lublinie od 2014 roku i wiemy jedno: wyjście na mia",
+  "sygnaly": [
+   "dowoz",
+   "rezerwacje",
+   "rzemieslnicze"
+  ],
+  "rok": "2014"
+ },
+ {
+  "id": "9ee2dbeb-6c16-4c78-a1ff-35274f591d12",
+  "nazwa": "Wytwórnia Pizzy",
+  "miasto": "Lublin",
+  "branza": "pizza",
+  "www": "https://www.wytworniapizzy.pl",
+  "notatka_osm": "fast_food, kuchnia pizza, tel +48 81 465 28 28",
+  "tytul": "Pizzeria Wytwórnia Pizzy | Pizza z dowozem na telefon w Lublinie",
+  "opis": "Pizza z dowozem w Lublinie! Pizza, sałatki, napoje (w cenie sklepowej), mega promocje. Działamy w weekend do 23, tydzień do 22. Sprawdź!",
+  "naglowki": [
+   "Promocja Dwie 32cm za 56,90 zł!",
+   "Promocja Dwie 42cm za 72,90 zł",
+   "Promocja Trzy 32cm za 79,90 zł!",
+   "Promocja Trzy 42cm za 101,90 zł!",
+   "Promocja Cztery 32cm za 101,90 zł!",
+   "Promocja Cztery 42cm za 129,90 zł"
+  ],
+  "tekst": "Pizzeria Wytwórnia Pizzy | Pizza z dowozem na telefon w Lublinie Wytwórnia Pizzy Pizza Zadzwoń i zamów: 81 465 28 28 Lublin O nas Promocje Menu Kontakt i zamówienie Facebook Zamów online! Promocja Dwie 32cm za 56,90 zł! Wytwórnia Pizzy proponuje zestaw 2 mniejszych pizz ~32cm z 3 dowolnymi dodatkami każda - całość 56,90 zł! Bazą pizzy jest sos pomidorowy, ser mozarella i przyprawy. Pizza (+/- 1 cm ;). CENA OBOWIĄZUJE W PIZZERII W LUBLINIE . Idealne dla dwóch/dwójki Promocja Dwie 42cm za 72,90 zł",
+  "sygnaly": [
+   "dowoz",
+   "promocje"
+  ]
+ },
+ {
+  "id": "0e11c9fe-f31c-4f68-a4fc-9f725601e5fa",
+  "nazwa": "Pizzeria Gruby Benek",
+  "miasto": "Lublin",
+  "branza": "pizza",
+  "www": "https://www.grubybenek.pl/restauracja/lublin",
+  "notatka_osm": "restaurant, kuchnia pizza;_burgery;_sałatki;_kurczak, tel +48 500 483 400",
+  "tytul": "Menu Gruby Benek Lublin. Zamów i zapłać wygodnie online",
+  "opis": "Sprawdź menu i promocje pizzerii Gruby Benek Lublin. Pizza i pozostałe dania dostępne zarówno w dostawie jak i na miejscu. Szybko i sprawnie złóż zamówienie przez internet i opłać online.",
+  "naglowki": [
+   "Menu",
+   "Nasze menu",
+   "Oferta",
+   "MENU SEZONOWE",
+   "-15% NA ZESTAW SEZONOWY Z COCA-COLA",
+   "PIZZA"
+  ],
+  "tekst": "Gruby Benek Lublin. Zamów i zapłać wygodnie online Przejdź do głównej zawartości Koszyk POZNAJ NASZE NOWE SEZONOWE MENU Więcej Do prawidłowego działania strony wymagane są sessionStorage oraz localStorage . Czy korzystasz z trybu przeglądania prywatnego? Korzystasz z przestarzałej przeglądarki . Prosimy zaktualizować przeglądarkę w celu bezproblemowego korzystania ze strony. Informacje O nas Wykaz alergenów REGULAMINY Polityka cookies Zamów Lokale Otwórz lokal Centrala RODO Biuro Prasowe Wydarze",
+  "sygnaly": [
+   "dowoz",
+   "wege-opcje",
+   "promocje"
+  ]
+ },
+ {
+  "id": "2ce0a8ba-2c30-4da6-9c28-d34eb30f5682",
+  "nazwa": "SAO MAI Smaki Orientalne",
+  "miasto": "Lublin",
+  "branza": "sushi/azja",
+  "www": "https://sao-mai.pl/",
+  "notatka_osm": "restaurant, kuchnia asian, tel +48 730 733 533",
+  "tytul": "SAO-MAI Smaki Orientalne Lublin",
+  "naglowki": [],
+  "tekst": "SAO-MAI Smaki Orientalne Lublin Zamówienia tel. 81 441 53 52 Strona główna O nas Menu Zamów Online Galeria Kontakt Restauracja 'SAO MAI’ zmieniła adres . Teraz mieścimy się na ul. Chodźki 13A (akademik delta – parter) Za budynkiem znajduje się prywatny parking dla gości resatauracji Większy nowy lokal, nowe dania, ten sam super klimat, miła i pomocna obsługa. Zapraszamy musicie przekonać się sami ! ;) tel. 81 441 53 52 lub 730 733 533 ZAPRASZAMY SERDECZNIE !! Warning : Undefined variable $post_t",
+  "sygnaly": [
+   "dowoz",
+   "promocje"
+  ]
+ },
+ {
+  "id": "04eb7862-bc8a-478b-aeb5-c6cd0108de68",
+  "nazwa": "Szaszłyki",
+  "miasto": "Lublin",
+  "branza": "kebab/street food",
+  "www": "https://szaszlyki.lublin.pl",
+  "notatka_osm": "fast_food, kuchnia shashlik",
+  "tytul": "Szaszłyki Zdrojowa - kultowe szaszłyki - Lublin",
+  "opis": "Szaszłyki ZdrojowaSzaszłyki Zdrojowa - kultowe szaszłyki w Lublinie",
+  "naglowki": [
+   "Kultowe szaszłyki w Lublinie",
+   "Tradycja",
+   "Jakość",
+   "Smak",
+   "Nasze szaszłyki",
+   "Weż na wynos!"
+  ],
+  "tekst": "Szaszłyki Zdrojowa - kultowe szaszłyki - Lublin szaszłyki menu o nas współpraca kontakt szaszłyki menu o nas współpraca kontakt Kultowe szaszłyki w Lublinie Tradycja Nasz lokal działa nieprzerwanie od 1991 roku serwując nieprzerwanie ten sam produkt. Jakość Używamy tylko najlepszego mięsa, doskonałej słoniny oraz świeżej cebuli. Smak Nasze szaszłyki to wyjątkowy smak, który doceniły tysiące klientów. Nasze szaszłyki Szaszłyki Zdrojowa to legendarny smak grillowego Lublina, który na stałe zagości",
+  "sygnaly": [
+   "na-wynos",
+   "nagrody",
+   "rodzinna-tradycja"
+  ],
+  "rok": "1991"
+ },
+ {
+  "id": "6adc9f9a-05c1-459f-8fa1-06058bef6e32",
+  "nazwa": "Grycan",
+  "miasto": "Lublin",
+  "branza": "cukiernia/lody",
+  "www": "https://grycan.pl",
+  "notatka_osm": "ice_cream",
+  "tytul": "Najlepsze lody tradycyjne, jogurtowe, sorbety z owoców i desery - producent - Grycan",
+  "opis": "Grycan to producent najlepszych lodów na rynku. Firma proponuje różnego rodzaju desery oraz lody bezglutenowe, gałkowe jak i tradycyjne. Zapraszamy do naszych lodziarni.",
+  "naglowki": [
+   "Tradycyjne ciasta świąteczne",
+   "Czekoladowa Celebracja",
+   "Nowe desery lodowe",
+   "Mój Grycan. Moje chwile.",
+   "Rozgrzewające herbaty",
+   "Lody to nasza życiowa pasja."
+  ],
+  "tekst": "--> Najlepsze lody tradycyjne, jogurtowe, sorbety z owoców i desery - producent - Grycan and tags on every page of your site. --> Sklep online Pobierz Menu Znajdź Lodziarnię Facebook YouTube #grycan Sklep online O nas Nowości Lody Lody w pudełkach Lody w kulkach Lodziarnio-kawiarnie Desery lodowe Ciasta Rurki z bitą śmietaną Kawy, herbaty, czekolady Soki 100%, Koktajle, Shaki Torty Torty lodowe i bezowe Desery w słoiczkach Karta Podarunkowa Lody w kulkach Znajdź lodziarnię Lodowe inspiracje Ofer",
+  "sygnaly": [
+   "nagrody",
+   "rodzinna-tradycja",
+   "promocje",
+   "dla-rodzin",
+   "vouchery"
+  ]
+ },
+ {
+  "id": "6f9911af-dbd9-43eb-8418-f40a52fcabc2",
+  "nazwa": "Atrium",
+  "miasto": "Lublin",
+  "branza": "wloska",
+  "www": "https://www.atrium.lublin.pl",
+  "notatka_osm": "restaurant, kuchnia italian, tel +48 81 5323066",
+  "tytul": "Kuchnia Włoska Lublin, Restauracja Włoska ATRIUM, Ristorante Italiano",
+  "opis": "Restauracja Atrium w Lublinie oferuje dania kuchni włoskiej. Ristorante Pizzeria Atrium propone la vera cucina italiana, Stare Miasto",
+  "naglowki": [
+   "Najlepsza kuchnia włoska w Lublinie",
+   "Najlepsza Kuchnia włoska w Lublinie"
+  ],
+  "tekst": "Kuchnia Włoska Lublin, Restauracja Włoska ATRIUM, Ristorante Italiano Przejdź do treści Lublin, ul. Rynek 2 (Stare Miasto) 81 532 30 66 601 848 031 Facebook Instagram Home O Nas Menu Przystawki Zupy Dania główne Ryby i owoce morza Sałatki Makarony i risotta Dania dla dzieci Pizza Desery Grzanki i pieczywo Dodatki Napoje i alkohole Catering Karta Win Galeria Kontakt Home O Nas Menu Przystawki Zupy Dania główne Ryby i owoce morza Sałatki Makarony i risotta Dania dla dzieci Pizza Desery Grzanki i p",
+  "sygnaly": [
+   "dowoz",
+   "imprezy-catering",
+   "nagrody",
+   "rodzinna-tradycja",
+   "dla-rodzin"
+  ]
+ },
+ {
+  "id": "3763913d-55f0-4643-a58d-bd937f63720e",
+  "nazwa": "Peccato di Gola",
+  "miasto": "Lublin",
+  "branza": "wloska",
+  "www": "https://peccato.pl",
+  "notatka_osm": "restaurant, kuchnia italian, tel +48666621521",
+  "tytul": "Strona główna - Peccato Di Gola",
+  "opis": "Witamy w Peccato di Gola O nas Peccato di Gola to mała, klimatyczna restauracja wypełniona po brzegi miłością do włoskiej kuchni. Skupiamy się na tym, co najważniejsze, czyli uśmiechu, dobrym cieście i prawdziwych włoskich dodatkach. W naszym menu znajdziesz pizze ROSSA I BIANCA. Rossa powstała na b",
+  "naglowki": [
+   "Witamy w",
+   "Peccato di Gola",
+   "O nas",
+   "ESTD 2023",
+   "Chef's kiss",
+   "Opinie naszych klientów"
+  ],
+  "tekst": "- Peccato Di Gola Skip to content Strona główna Menu Menu Toggle Menu Koralowa Menu Rynek O nas Kontakt Organizacja imprez Organizacja imprez Zarezerwuj stolik Zarezerwuj stolik Strona główna O nas Menu Menu Toggle Menu Koralowa Menu Rynek Kontakt Organizacja imprez Rezerwacja stolika Main Menu Strona główna O nas Menu Menu Toggle Menu Koralowa Menu Rynek Kontakt Organizacja imprez Rezerwacja stolika Witamy w Peccato di Gola O nas Peccato di Gola to mała, klimatyczna restauracja wypełniona po br",
+  "sygnaly": [
+   "rezerwacje",
+   "nagrody",
+   "rodzinna-tradycja",
+   "promocje",
+   "vouchery"
+  ]
+ },
+ {
+  "id": "557fd0c2-5e2f-461c-9bb1-fab67dfd3ac0",
+  "nazwa": "Primitivo",
+  "miasto": "Lublin",
+  "branza": "wloska",
+  "www": "https://www.primitivolublin.pl/",
+  "notatka_osm": "restaurant, kuchnia italian, tel +48 510 017 119",
+  "tytul": "Restauracja i Pizzeria Primitivo Lublin | Pizza Neapolitańska | Unicka 3",
+  "opis": "Autorska włoska restauracja i pizzeria przy ul. Unickiej 3 w Lublinie. Pizza neapolitańska, makarony i zupy na miejscu oraz z dowozem. 15% rabatu online!",
+  "naglowki": [
+   "Gdzie jesteśmy?",
+   "Zadzwoń do nas",
+   "Godziny otwarcia",
+   "Primitivo Lublin",
+   "Sprawdź nasze Najlepsze Promocje",
+   "SIX SEVEN"
+  ],
+  "tekst": "Restauracja i Pizzeria Primitivo Lublin | Pizza Neapolitańska | Unicka 3 Przejdź do głównej zawartości Zamów online 📅 Zamawiaj dania z wyprzedzeniem na specjalne okazje! Więcej Do prawidłowego działania strony wymagane są sessionStorage oraz localStorage . Czy korzystasz z trybu przeglądania prywatnego? Korzystasz z przestarzałej przeglądarki . Prosimy zaktualizować przeglądarkę w celu bezproblemowego korzystania ze strony. Start Uroczystości O nas Menu w lokalu Menu Promocje Galeria Kontakt Op",
+  "sygnaly": [
+   "dowoz",
+   "imprezy-catering",
+   "na-wynos",
+   "nagrody",
+   "rodzinna-tradycja",
+   "promocje",
+   "ma-aplikacje"
+  ]
+ },
+ {
+  "id": "5c1fc40f-4b30-4faf-b461-579fb6571b74",
+  "nazwa": "Pyszny Zajazd",
+  "miasto": "Lublin",
+  "branza": "cukiernia/lody",
+  "www": "https://www.pysznyzajazd.pl/",
+  "notatka_osm": "restaurant, kuchnia ice_cream;regional, tel +48503917677",
+  "tytul": "Pyszny Zajazd",
+  "naglowki": [
+   "Zapraszamy do stołu",
+   "Galeria",
+   "O nas",
+   "Co sądzą nasi klienci",
+   "Serdecznie polecam",
+   "Pysznie!"
+  ],
+  "tekst": "Pyszny Zajazd '; En En De Fr Strona główna Aktualności Menu Menu codzienne Menu okolicznościowe Galeria Wirtualna wycieczka Kontakt Po Kuchennych Rewolucjach Zapraszamy do stołu BOGACTWO SMAKÓW Specjały kuchni staropolskiej i regionalnej w nowych odsłonach PYSZNIE DLA KAŻDEGO Menu na każdą okazję: rodzinne spotkania, służbowa kolacja, imprezy okolicznościowe Zobacz menu Zobacz menu WYJĄTKOWA ATMOSFERA Przytulny i barwny lokal w klimacie staropolskiej karczmy Galeria Zobacz całą galerię Dowiedz s",
+  "sygnaly": [
+   "imprezy-catering",
+   "rodzinna-tradycja",
+   "ogrod-taras",
+   "wege-opcje"
+  ]
+ },
+ {
+  "id": "63ebb3d4-128c-4084-bc86-a7d361f5b426",
+  "nazwa": "Ricetta",
+  "miasto": "Lublin",
+  "branza": "wloska",
+  "www": "https://trattoria-ricetta.eatbu.com",
+  "notatka_osm": "restaurant, kuchnia italian, tel +48668003263",
+  "tytul": "Trattoria Ricetta - Lublin | Włoska kuchnia blisko mnie | Rezerwuj teraz",
+  "opis": "Zanurz się w prawdziwie włoskim smaku w sercu Lublina! 🍝🍷",
+  "naglowki": [
+   "Trattoria Ricetta",
+   "🇮🇹 Trattoria Ricetta Lublin 🇮🇹",
+   "Spotkajmy się w RICETTA!",
+   "Nasze usługi",
+   "opcje płatności",
+   "Godziny otwarcia"
+  ],
+  "tekst": "Trattoria Ricetta - Lublin | Włoska kuchnia blisko mnie | Rezerwuj teraz Trattoria Ricetta Polski Čeština Deutsch English Español Français Hrvatski Italiano Magyar Nederlands Polski Português Română Русский Slovensky Türkçe Українська Nasze menu Zarezerwuj Galeria O nas Kontakt Polski Čeština Deutsch English Español Français Hrvatski Italiano Magyar Nederlands Polski Português Română Русский Slovensky Türkçe Українська Trattoria Ricetta Serdecznie witamy... Dla Ciebie przygotujemy coś pysznego!!",
+  "sygnaly": [
+   "rezerwacje",
+   "imprezy-catering",
+   "na-wynos",
+   "rodzinna-tradycja",
+   "ogrod-taras"
+  ]
+ },
+ {
+  "id": "0dd9e4f9-0410-4365-bba6-ae0757c471be",
+  "nazwa": "Od Kuchni",
+  "miasto": "Lublin",
+  "branza": "wloska",
+  "www": "https://www.odkuchni-restauracja.pl",
+  "notatka_osm": "restaurant, kuchnia italian",
+  "tytul": "Restauracja OD KUCHNI by Bartosz Sadowski / Tu jedzenie śpiewa, a muzyka smakuje...",
+  "opis": "Restauracja OD KUCHNI Stare Miasto prowadzona przez Bartosza Sadowskiego, mieszcząca się przy ul. Grodzkiej 26 w Lublinie, to oferta dla wyjątkowych smakoszy kuchni slow-food, którzy poza wykwintnym smakiem chcieliby podejrzeć jak przygotowywane jest ich danie...",
+  "naglowki": [
+   "Filozofia Od Kuchni",
+   "Już jest! Wyjątkowa oferta na świąteczny stół 2026",
+   "Już jest! Wyjątkowa oferta na świąteczny stół 2024",
+   "Aktualny stan! Grodzka 26",
+   "Nasi Partnerzy",
+   "Restauracja OD KUCHNI Stare Miasto"
+  ],
+  "tekst": "Restauracja OD KUCHNI by Bartosz Sadowski / Tu jedzenie śpiewa, a muzyka smakuje... ul. Grodzka 26, 20-112 Lublin \">info@odkuchni-restauracja.pl +48 505 177 411 home o nas aktualności menu Przystawki Piwne przekąski Zupy Dania główne Makarony Świeże ryby i Owoce Morza Burgery Sałatki Desery Napoje imprezy galeria kontakt Filozofia Od Kuchni Otwarta kuchnia – na ludzi, smaki. Widać pracę naszych kucharzy, można zamienić słowo z Szefem Kuchni. Nie mrozimy – zamawiamy tyle, ile potrzeba. Jeżeli cze",
+  "sygnaly": [
+   "dla-rodzin"
+  ]
+ },
+ {
+  "id": "6d744831-1c0f-4fb2-85d4-61fdaa8094f5",
+  "nazwa": "Bombardino Trattoria Węglin",
+  "miasto": "Lublin",
+  "branza": "restauracja",
+  "www": "https://bombardino.lublin.pl",
+  "tytul": "Bombardino – pyszne jedzenie w mieście Lublin",
+  "naglowki": [
+   "DRIVE THRU",
+   "APLIKACJĘ"
+  ],
+  "tekst": "Bombardino – pyszne jedzenie w mieście Lublin Węglin ul. Jana Pawła II 51 797 797 370 Czechów ul. Północna 28c 81 465 11 11 Jana Pawła II 51 797 797 370 Czechów ul. Północna 28c 81 465 11 11 --> Home Menu Team Kontakt Praca Rezerwacje Home Team Menu Kontakt Praca Rezerwacje --> menu Botanik menu Trattoria Wspólne śniadanie, biznesowy lunch, rodzinny obiad, a może wieczorny drink z przyjaciółmi? Tylko w Bombardino! --> OFICJALNY SPONSOR Bombardino: rodzina, przyjaciele, sąsiedzi. Bombardino to mi",
+  "sygnaly": [
+   "rezerwacje",
+   "sniadania",
+   "rodzinna-tradycja",
+   "ma-aplikacje"
+  ]
+ },
+ {
+  "id": "3930b7de-030f-4cfc-b8e9-e50c2e7a7cc3",
+  "nazwa": "Chili",
+  "miasto": "Lublin",
+  "branza": "restauracja",
+  "www": "https://www.chili-lublin.pl",
+  "notatka_osm": "restaurant, tel +48817458857",
+  "tytul": "CHILI RESTAURACJA&PUB - OFICJALNA STRONA - zamów pizzę online!",
+  "opis": "CHILI RESTAURACJA&PUB, ul. Pogodna 28A Lublin - zamów pizzę, hamburgery, obiad i wiele innych przez internet. Zapłać gotówką lub online a my zajmiemy się resztą.",
+  "naglowki": [
+   "W t y m t y g o d n i u p o l e c a m y ! ! ! 7 - 1 2 . 1 2 . 2 0 2 6",
+   "Sztukę mięsa w sosie chrzanowym podawana z ziemniakami i ogórkiem kiszonym",
+   "Pierś z kurczaka po hawajsku z ananasem i żurawiną, ziemniaki opiekane, sałatka wiosenna",
+   "L o r e m i p s u m T i t l e 3",
+   "Lorem ipsum",
+   "Gdzie jesteśmy?"
+  ],
+  "tekst": "CHILI RESTAURACJA&PUB - OFICJALNA STRONA - zamów pizzę online! Przejdź do głównej zawartości Zamów online 📅 Zamawiaj dania z wyprzedzeniem na specjalne okazje! Więcej Do prawidłowego działania strony wymagane są sessionStorage oraz localStorage . Czy korzystasz z trybu przeglądania prywatnego? Korzystasz z przestarzałej przeglądarki . Prosimy zaktualizować przeglądarkę w celu bezproblemowego korzystania ze strony. Start Strona główna O nas Catering Uroczystości Pizza Lublin Rynek Pizzeria Lubli",
+  "sygnaly": [
+   "dowoz",
+   "rezerwacje",
+   "imprezy-catering"
+  ]
+ },
+ {
+  "id": "cd3a3490-9546-45bf-80ad-ddb6d2f48282",
+  "nazwa": "GreenHouse Bistro Wegańskie",
+  "miasto": "Lublin",
+  "branza": "restauracja",
+  "www": "https://www.greenhousebistroweganskie.pl",
+  "notatka_osm": "strona 24jgora.pl dotyczy lokalu w Jeleniej Górze a nie w Lublinie - podejrzenie błędnych danych źródłowych",
+  "tytul": "GreenHouse Bistro Wegańskie",
+  "opis": "Jedyny lokal wegański w Karkonoszach !",
+  "naglowki": [],
+  "tekst": "GreenHouse Bistro Wegańskie",
+  "sygnaly": [
+   "wege-opcje"
+  ]
+ },
+ {
+  "id": "15ceef11-2686-45fd-a3f3-f73ab6fb82c1",
+  "nazwa": "Kuchnia",
+  "miasto": "Lublin",
+  "branza": "restauracja",
+  "www": "http://www.kuchnia6c.pl/",
+  "notatka_osm": "restaurant, tel +48 81 516 71 72",
+  "tytul": "KUCHNIA | ul. Organowa 6 lok. C, 20-882 Lublin, tel. 539 969 775",
+  "naglowki": [
+   "Menu",
+   "DANIE DNIA",
+   "Kotlet pożarski, ziemniaki, marchewka z groszkiem 25 zł",
+   "Pierogi z soczewicą 21 zł",
+   "Zupa cebulowa z grzankami 8 zł"
+  ],
+  "tekst": "KUCHNIA | ul. Organowa 6 lok. C, 20-882 Lublin, tel. 539 969 775 ul. Organowa 6 lok. C, 20-882 Lublin, tel. 539 969 775 Menu Przeskocz do treści DANIE DNIA MENU LOKALIZACJA KONTAKT DANIE DNIA Danie dnia (czwartek 10 grudnia) Kotlet pożarski, ziemniaki, marchewka z groszkiem 25 zł Pierogi z soczewicą 21 zł Zupa cebulowa z grzankami 8 zł Menu Wigilijne Ryba po grecku 1 kg – 60 zł Barszcz czerwony 0,9 l – 20 zł Baleron białoruski 1 kg – 60 zł Sałatka jarzynowa 1 kg – 50 zł Kapusta wigilijna 1 kg – ",
+  "sygnaly": []
+ },
+ {
+  "id": "2300f133-8c8f-4de6-ab5e-f932fe97f479",
+  "nazwa": "Mandragora",
+  "miasto": "Lublin",
+  "branza": "restauracja",
+  "www": "https://mandragora.lublin.pl",
+  "tytul": "WIELE OKAZJI. JEDEN WSPÓLNY STÓŁ PRZYJĘCIA W MANDRAGORZE 2027",
+  "opis": "Mandragora jest jak żydowski dom, w którym atmosfera rodzinności, serdeczności, przyjaźni i miłości jest czymś naturalnym. Sercem kuchni jest tradycja, historia dania i szacunek do produktu.",
+  "naglowki": [
+   "Mandragora Wydarzenia",
+   "WIELE OKAZJI. JEDEN WSPÓLNY STÓŁ PRZYJĘCIA W MANDRAGORZE 2027",
+   "CATERING ŚWIĄTECZNY – ZAMÓWIENIA DO 15 GRUDNIA!",
+   "Śledzik inny niż wszystkie",
+   "Mandragora Bakery and Pastry. Na dobre rzeczy warto poczekać .",
+   "Koncert muzyki klezmerskiej 18.12.2026"
+  ],
+  "tekst": "WIELE OKAZJI. JEDEN WSPÓLNY STÓŁ PRZYJĘCIA W MANDRAGORZE 2027 Menu Wina Imprezy okolicznościowe Wydarzenia Imprezy okolicznościowe Kontakt Blog PL sklep online Mandragora Wydarzenia 07.12.2026 WIELE OKAZJI. JEDEN WSPÓLNY STÓŁ PRZYJĘCIA W MANDRAGORZE 2027 30.10.2026 CATERING ŚWIĄTECZNY – ZAMÓWIENIA DO 15 GRUDNIA! 09.10.2026 Śledzik inny niż wszystkie 12.01.2026 Mandragora Bakery and Pastry. Na dobre rzeczy warto poczekać . 07.07.2024 Koncert muzyki klezmerskiej 18.12.2026 17.04.2024 Smak Mandrago",
+  "sygnaly": [
+   "dowoz",
+   "rezerwacje",
+   "imprezy-catering",
+   "sniadania",
+   "vouchery"
+  ]
+ },
+ {
+  "id": "2030a069-00ee-438c-9d85-6c43eba46534",
+  "nazwa": "Na Rogatce",
+  "miasto": "Lublin",
+  "branza": "restauracja",
+  "www": "http://www.narogatce.pl",
+  "notatka_osm": "restaurant, kuchnia international",
+  "tytul": "Na Rogatce",
+  "opis": "",
+  "naglowki": [
+   "Na Rogatce",
+   "Imprezy okolicznościowe",
+   "Organizujemy",
+   "Nasi goście nas ocenili",
+   "Sprawdź czym się wyróżniamy",
+   "Czekamy na Państwa"
+  ],
+  "tekst": "Na Rogatce Strona główna LUBELSKIE Restauracja Hotel Konferencje Przyjęcia Galeria Kontakt W naszej ofercie znajdą państwo 28 miejsc noclegowych Restauracja z wyjątkowym menu Przyjęcia bankiety, catering W naszej ofercie znajdą państwo 28 miejsc noclegowych Restauracja z wyjątkowym menu Przyjęcia bankiety, catering W naszej ofercie znajdą państwo 28 miejsc noclegowych Restauracja z wyjątkowym menu Przyjęcia bankiety, catering W naszej ofercie znajdą państwo 28 miejsc noclegowych Restauracja z wy",
+  "sygnaly": [
+   "rezerwacje",
+   "imprezy-catering",
+   "nagrody",
+   "rodzinna-tradycja"
+  ]
+ },
+ {
+  "id": "bbf08b2d-6a6b-4169-b92f-c4c4141a6438",
+  "nazwa": "Nie Wylej",
+  "miasto": "Lublin",
+  "branza": "restauracja",
+  "www": "https://niewylej.pl",
+  "tytul": "Nie wylej - kawiarnia speciality w Lublinie, kawy w paczkach, sklep online",
+  "opis": "Nie Wylej to kawiarnia speciality w Lublinie, gdzie znajdziesz najwyższej jakości kawy, alternatywne metody parzenia, kawę w paczce i sklep internetowy.",
+  "naglowki": [
+   "Kawiarnia Nie wylej",
+   "Zamów u nas:",
+   "Gdzie jesteśmy?"
+  ],
+  "tekst": "Nie wylej - kawiarnia speciality w Lublinie, kawy w paczkach, sklep online Przejdź do treści głównej Menu O nas Menu kawiarni Sklep z kawą Kawiarnia Nie wylej Sprawdź produkty Nasze menu Zamów u nas: HAYB Się przelewa Owoc 250g 52.99zł HAYB Się Przelewa Tropik 250g 53.99zł HAYB Się przelewa Kwiat 250g 52.99zł HAYB Się Przelewa Klasyk 250g 44.99zł HAYB Się przelewa Kolumbia Decaf 250g 54.99zł Audun Drip No. 1 Rwanda 1kg 179.00zł Audun Drip No. 2 Brazylia 1kg 159.00zł Nowość Audun Kenia Mitondo 25",
+  "sygnaly": [
+   "rzemieslnicze",
+   "promocje"
+  ]
+ },
+ {
+  "id": "d91f4c01-2416-42fe-9cbd-2d2563f6b82f",
+  "nazwa": "Ostro",
+  "miasto": "Lublin",
+  "branza": "restauracja",
+  "www": "https://ristoteca.pl",
+  "tytul": "Strona główna - Restauracja Ostro",
+  "opis": "JEDYNA W LUBLINIE RISTOTECA — RISTORANTE & DISCOTECA W JEDNYM! Witamy w Ostro ristoteca, pierwszym takim miejscu w Polsce! Czeka Was niesamowita przygoda z włoską kuchnią wymieszaną z lokalnym twistem oraz wspaniała zabawa na parkiecie do rana. Imprezowy vibe tego miejsca porwie Was do tańca, a nasi",
+  "naglowki": [
+   "JEDYNA W LUBLINIE RISTOTECA — RISTORANTE & DISCOTECA W JEDNYM!",
+   "NASZE MENU",
+   "WYBRANE ŚNIADANIA",
+   "PROSECCO DO ŚNIADANIA",
+   "BAJGIEL",
+   "OMLET MUSHROOM"
+  ],
+  "tekst": "- Restauracja Ostro Przejdź do treści Menu Menu MENU TEAM REZERWACJE REGULAMIN KONTAKT JEDYNA W LUBLINIE RISTOTECA — RISTORANTE & DISCOTECA W JEDNYM! Witamy w Ostro ristoteca, pierwszym takim miejscu w Polsce! Czeka Was niesamowita przygoda z włoską kuchnią wymieszaną z lokalnym twistem oraz wspaniała zabawa na parkiecie do rana. Imprezowy vibe tego miejsca porwie Was do tańca, a nasi kucharze zaskoczą nietuzinkowymi połączeniami kuchni włoskiej, amerykańskiej, polskiej i lubelskiej. Jesteśmy w ",
+  "sygnaly": [
+   "rezerwacje",
+   "sniadania",
+   "nagrody",
+   "promocje",
+   "dla-rodzin"
+  ]
+ },
+ {
+  "id": "4ba4c70d-59dd-4cd7-9a8b-0a290592adb7",
+  "nazwa": "Perliczka",
+  "miasto": "Lublin",
+  "branza": "restauracja",
+  "www": "https://restauracjaperliczka.com/",
+  "notatka_osm": "restaurant, kuchnia polish, tel +48570367895",
+  "tytul": "PERLICZKA w Lublinie, zasmakuj polskiej gościnności!",
+  "naglowki": [
+   "Wydarzenia Wydarzenia",
+   "O Perliczce O Perliczce",
+   "Restauracja Perliczka",
+   "karta Dań karta Dań",
+   "Dania Główne",
+   "Śniadania"
+  ],
+  "tekst": "PERLICZKA w Lublinie, zasmakuj polskiej gościnności! Zapraszamy do restauracji Perliczka w Lublinie. Zasmakuj polskiej gościnności! O Perliczce / About us Menu Dania Główne Dla Dzieci Przystawki Wydarzenia / Events W obiektywie Kontakt / Contact REKOMENDUJĄ +48 570 367 895 perliczkarestauracja@gmail.com Poznaj naszą restaurację Poznaj nasze menu Perliczka w obiektywie Wydarzenia Wydarzenia Nie ma lepszej miejscówki niż nasze Stare Miasto ! To nie bistro przy ruchliwej ulicy ani kawa w Macu. Tuta",
+  "sygnaly": [
+   "sniadania",
+   "rodzinna-tradycja",
+   "ogrod-taras",
+   "dla-rodzin"
+  ]
+ },
+ {
+  "id": "8d51e3e8-fcfc-4bab-b999-a99dc2ed6903",
+  "nazwa": "Pizza Lover",
+  "miasto": "Lublin",
+  "branza": "restauracja",
+  "www": "https://www.pizzaloverlublin.pl",
+  "tytul": "PizzaLover",
+  "opis": "PizzaLover. Lublin, Poland",
+  "naglowki": [],
+  "tekst": "PizzaLover Używamy plików cookie w celu zapewnienia najlepszej jakości korzystania z naszych usług. Używamy plików cookie i podobnych technologii do zapewnienia funkcjonalności strony internetowej, analityki oraz personalizacji reklam. Pliki cookie i identyfikatory reklamowe mogą być wykorzystywane do reklam spersonalizowanych i niespersonalizowanych. Więcej informacji znajduje się w naszej Polityka Plików Cookie . Zarządzaj Tylko niezbędne Akceptuj",
+  "sygnaly": [
+   "nagrody"
+  ]
+ },
+ {
+  "id": "85334909-103b-4f95-b0f2-6fc1a1ecfbc0",
+  "nazwa": "Plackarnia",
+  "miasto": "Lublin",
+  "branza": "restauracja",
+  "www": "https://www.plackarnia.pl",
+  "tytul": "Plackarnia :: Najlepsza pizza i placki ziemniaczane w Lublinie",
+  "opis": "Pizza Lublin, pizza na telefon, pizza dostawa, restauracja Lublin, burger Lublin, kapsalon dowóz, pizza z dostawą",
+  "naglowki": [],
+  "tekst": "Plackarnia :: Najlepsza pizza i placki ziemniaczane w Lublinie Używamy plików cookie w celu zapewnienia najlepszej jakości korzystania z naszych usług. Używamy plików cookie i podobnych technologii do zapewnienia funkcjonalności strony internetowej, analityki oraz personalizacji reklam. Pliki cookie i identyfikatory reklamowe mogą być wykorzystywane do reklam spersonalizowanych i niespersonalizowanych. Więcej informacji znajduje się w naszej Polityka Plików Cookie . Zarządzaj Tylko niezbędne Akc",
+  "sygnaly": [
+   "nagrody"
+  ]
+ },
+ {
+  "id": "7b142904-2e9f-4b88-ba48-e8a09f3cf158",
+  "nazwa": "Restauracja Bona",
+  "miasto": "Lublin",
+  "branza": "restauracja",
+  "www": "https://restauracjabona.pl",
+  "tytul": "Home - Restauracja Bona",
+  "opis": "Bona krolowa smaku Zarezerwuj stolik Otwarta w sercu historycznego Lublina, Restauracja Bona zaprasza na wyjątkowe doznania kulinarne w niepowtarzalnej atmosferze. Nasza historia zaczyna się w 2023 roku, kiedy to w zabytkowej kamienicy przy ulicy Kowalskiej postanowiliśmy stworzyć miejsce, które łąc",
+  "naglowki": [
+   "Bona",
+   "krolowa smaku",
+   "Sprawdź specjały od królowej",
+   "MENU",
+   "KOKTAILE",
+   "ŚNIADANIA"
+  ],
+  "tekst": "- Restauracja Bona Skip to content Zarezerwuj stolik Zarezerwuj stolik Home O nas Menu Imprezy okolicznościowe Kontakt Main Menu Home O nas Menu Imprezy okolicznościowe Kontakt Zarezerwuj stolik Zarezerwuj stolik Bona krolowa smaku Zarezerwuj stolik Otwarta w sercu historycznego Lublina, Restauracja Bona zaprasza na wyjątkowe doznania kulinarne w niepowtarzalnej atmosferze. Nasza historia zaczyna się w 2023 roku, kiedy to w zabytkowej kamienicy przy ulicy Kowalskiej postanowiliśmy stworzyć miejs",
+  "sygnaly": [
+   "dowoz-przez-portale",
+   "rezerwacje",
+   "imprezy-catering",
+   "sniadania",
+   "rodzinna-tradycja",
+   "ogrod-taras"
+  ],
+  "rok": "2023"
+ },
+ {
+  "id": "afd8d84c-d8bc-4cce-9239-d76863fa86f2",
+  "nazwa": "Arabeska",
+  "miasto": "Zamość",
+  "branza": "kawiarnia",
+  "www": "https://arabeskakawiarnia.pl",
+  "notatka_osm": "cafe",
+  "tytul": "Arabeska - kawiarnia i cukiernia w Zamościu",
+  "opis": "Arabeska przy ul. Bazyliańskiej 1 w Zamościu: kawa, śniadania, ciasta z własnej cukierni, torty na zamówienie, lody, drinki i wydarzenia.",
+  "naglowki": [
+   "Kawiarnia i cukiernia na Starym Mieście w Zamościu",
+   "Tu pachnie kawą i ciastem",
+   "Kawa",
+   "Cukiernia",
+   "Śniadania & Lunch",
+   "Zostań na dłużej"
+  ],
+  "tekst": "Arabeska - kawiarnia i cukiernia w Zamościu Menu Cukiernia Kontakt Więcej Kawa Śniadania Lody Wydarzenia Cocktail Bar 🇬🇧 English Kawiarnia i cukiernia na Starym Mieście w Zamościu Kawa, śniadania, ciasta z naszej cukierni, lody i drinki na zamojskiej Starówce. Zobacz menu Bazyliańska 1, Zamość G o o g l e Arabeska to moje ulubione miejsce w Zamościu. Iwona Pietrzyk G o o g l e Przyjemne miejsce na śniadania na mapie Zamościa. Agnieszka Zm G o o g l e Pyszne ciasta i pralinki, bardzo dobra kawa",
+  "sygnaly": [
+   "sniadania"
+  ]
+ },
+ {
+  "id": "e0ad47e0-36db-4704-a4e8-c6c4c5c314ba",
+  "nazwa": "Bella Italia",
+  "miasto": "Radom",
+  "branza": "pizza",
+  "www": "https://bellaitalia.radom.pl",
+  "notatka_osm": "restaurant, kuchnia italian;pizza, tel +48 791 591 591",
+  "tytul": "- Najlepsza pizza w Radomiu Bella Italia",
+  "opis": "Pizzeria - Trattoria Bella Italia to przytulne miejsce o niepowtarzalnej, rodzinnej atmosferze, pełne blasku świec i kwiatów...&lt;br /&gt;Miłośnicy kuchni włoskiej znajdu tu nie tylko najlpesze dania przygotowane na bazie oryginalnych produktów, lecz także spokój i wytchninie od zgiełku miasta. Wsz",
+  "naglowki": [
+   "- Najlepsza pizza w Radomiu Bella Italia"
+  ],
+  "tekst": "- Najlepsza pizza w Radomiu Bella Italia - Najlepsza pizza w Radomiu Bella Italia Idź do spisu treści Menu główne: HOME KARIERA O NAS MENU GALERIA CATERING KONTAKT Bella Italia to włoska restauracja, w której poczują Państwo bogactwo smaków kuchni śródziemnomorskiej i cudowną atmosferę typową dla włoskich trattorii. W menu znajduje się wiele specjałów charakterystycznych dla regionu. Dania przygotowujemy z oryginalnych produktów premium sprowadzanych wprost ze słonecznej Italii. HOME | KARIERA |",
+  "sygnaly": [
+   "imprezy-catering",
+   "nagrody"
+  ]
+ },
+ {
+  "id": "c2e209ec-b9c4-4012-ad71-006efa428522",
+  "nazwa": "Bianca Pizzeria",
+  "miasto": "Kielce",
+  "branza": "pizza",
+  "www": "https://www.biancapizzeria.pl",
+  "notatka_osm": "fast_food, kuchnia pizza;salad;fried_food",
+  "tytul": "Pizzeria Bianca - Kielce",
+  "opis": "Pizzeria Bianca - Kielce. Pizza, Sosy, Sałatki, Przekąski. Zamów z dowozem lub odbiorem własnym.",
+  "naglowki": [
+   "Pizzeria Bianca - Kielce - Pizzeria Bianca - Kielce",
+   "Pizza",
+   "Pizza pół na pół",
+   "Pizza Margherita",
+   "Pizza Salami",
+   "Pizza Capricciosa"
+  ],
+  "tekst": "Pizzeria Bianca - Kielce Pizzeria Bianca - Kielce - Pizzeria Bianca - Kielce menu Kontakt Pizza 43 Sosy 9 Sałatki 5 Przekąski 6 Zestawy 4 Napoje bezalkoholowe 10 Pizza 43 Sosy 9 Sałatki 5 Przekąski 6 Zestawy 4 Napoje bezalkoholowe 10 Pizza Rozmiary: 32 cm, 45 cm Pizza pół na pół Danie pół na pół Pizza Margherita sos pomidorowy / mozzarella 39,00 zł Pizza Salami mozzarella / sos pomidorowy / salami 42,00 zł Pizza Capricciosa sos pomidorowy / mozzarella / szynka / pieczarki 42,00 zł Pizza Hawajska",
+  "sygnaly": [
+   "dowoz"
+  ]
+ },
+ {
+  "id": "b93678f8-c5b8-4708-b579-7342de18c67b",
+  "nazwa": "Madonella Pizza",
+  "miasto": "Rzeszów",
+  "branza": "pizza",
+  "www": "https://www.madonella.pl",
+  "notatka_osm": "restaurant, kuchnia pizza, tel +48 530 996 100",
+  "tytul": "Madonella - Zamów i zapłać online - Madonella",
+  "opis": "Madonella - Zamów przez internet, zapłac gotówką lub online, dowieziemy do domu i biura",
+  "naglowki": [
+   "Gdzie jesteśmy?",
+   "Zadzwoń do nas",
+   "Godziny otwarcia",
+   "Zamów online",
+   "Rzeszów Madonella",
+   "Głodny? Zobacz Nasza oferta"
+  ],
+  "tekst": "Madonella - Zamów i zapłać online - Madonella Przejdź do głównej zawartości Zamów online Poznaj nasze promocje!!! Więcej Do prawidłowego działania strony wymagane są sessionStorage oraz localStorage . Czy korzystasz z trybu przeglądania prywatnego? Korzystasz z przestarzałej przeglądarki . Prosimy zaktualizować przeglądarkę w celu bezproblemowego korzystania ze strony. Start Menu Promocje Dostawa Galeria Opinie Kontakt Zamów online Zamów online Start Menu Promocje Dostawa Galeria Opinie Kontakt ",
+  "sygnaly": [
+   "dowoz",
+   "rodzinna-tradycja",
+   "promocje"
+  ]
+ },
+ {
+  "id": "17f79849-fc6d-4383-a499-a47d687ec0c6",
+  "nazwa": "Mazagran",
+  "miasto": "Zamość",
+  "branza": "kawiarnia",
+  "www": "https://mazagran.pl/",
+  "notatka_osm": "cafe, kuchnia coffee_shop, tel +48788804087",
+  "tytul": "Sklep Mazagran – świeżo palone Kawy i Herbaty Premium",
+  "opis": "Wyselekcjonowane Kawy Specialty · Herbaty Premium · Krówki Zamojskie · Chałwy · Wprost z Zamościa pod drzwi Twojego domu i biura! Poznaj wszystkie smaki.",
+  "naglowki": [
+   "Wyjątkowe produkty z zamojskiej kawiarni Mazagran prosto do Twojego domu",
+   "Nasze BESTSELLERY",
+   "PROMOCJE",
+   "Współpraca",
+   "Nasza kawiarnia artystyczna w Zamościu",
+   "★ CO PISZĄ O NAS NASI KLIENCI ★"
+  ],
+  "tekst": "Sklep Mazagran – świeżo palone Kawy i Herbaty Premium --> --> --> --> --> --> --> --> --> --> Przewiń do zawartości Szukaj: [email protected] Logowanie Koszyk / 0,00 zł Brak produktów w koszyku. Wróć do sklepu Koszyk Brak produktów w koszyku. Wróć do sklepu Darmowa wysyłka od 200 zł! Zrób zakupy za minimum 200 zł, a wyślemy je bezpłatnie do Paczkomatu InPost. Menu Kawy Speciality Kawy do ekspresu i kawiarki Herbaty liściaste Krówki Zamojskie Chałwy Współpraca Kontakt TELEFON/ SMS: 691 760 546 MA",
+  "sygnaly": [
+   "nagrody",
+   "rodzinna-tradycja",
+   "ogrod-taras",
+   "rzemieslnicze",
+   "promocje"
+  ]
+ },
+ {
+  "id": "e6905ce3-a1e7-4294-8f39-228180dcf87f",
+  "nazwa": "Na wypasie SmashBurger & Pizza",
+  "miasto": "Kielce",
+  "branza": "pizza",
+  "www": "https://nawypasiekielce.eatbu.com/?lang=pl",
+  "notatka_osm": "fast_food, kuchnia burger;pizza, tel +48 881 666 833",
+  "tytul": "Na Wypasie Smash Burger&pizza - Kielce | Amerykańska kuchnia blisko mnie | Rezerwuj teraz",
+  "opis": "Na Wypasie Smash Burger&Pizza – Smak, który wciąga! 🍔🔥🍕 - Szukasz miejsca w Kielcach, gdzie smak i jakość idą w parze? *Na Wypasie Smash Burger&Pizza* to lokal który zdobył uznanie mieszkańców dzięki wyjątkowym smash burgerom oraz pizzy przygotowywanej z włoskich składników. *Co wyróżnia Na Wypas",
+  "naglowki": [
+   "Na Wypasie Smash Burger&pizza",
+   "Na Wypasie Smash Burger&Pizza – Smak, który wciąga! 🍔🔥🍕",
+   "Nasza galeria",
+   "🔥 Smash Burgery – Soczysty Smak w Najlepszym Wydaniu! 🍔",
+   "🍕 Pizza – Smak na Wypasie! 🔥",
+   "Nasze usługi"
+  ],
+  "tekst": "Na Wypasie Smash Burger&pizza - Kielce | Amerykańska kuchnia blisko mnie | Rezerwuj teraz Na Wypasie Smash Burger&pizza Polski Čeština Deutsch English Español Français Hrvatski Italiano Magyar Nederlands Polski Português Română Русский Slovensky Türkçe Українська Nasze menu Zamów online Zarezerwuj Galeria O nas Kontakt Polski Čeština Deutsch English Español Français Hrvatski Italiano Magyar Nederlands Polski Português Română Русский Slovensky Türkçe Українська Na Wypasie Smash Burger&pizza Witaj",
+  "sygnaly": [
+   "dowoz",
+   "rezerwacje",
+   "na-wynos",
+   "nagrody",
+   "ogrod-taras",
+   "rzemieslnicze",
+   "dla-rodzin"
+  ]
+ },
+ {
+  "id": "378d6f5e-6d52-41d6-8799-1bc7ba70fd40",
+  "nazwa": "Pieprz i Bazylia",
+  "miasto": "Kielce",
+  "branza": "pizza",
+  "www": "https://pieprzibazylia.pl/",
+  "notatka_osm": "fast_food, kuchnia pizza",
+  "tytul": "Pieprz i Bazylia - Zamów i zapłać online - Pieprz i Bazylia",
+  "opis": "Pieprz i Bazylia - Zamów przez internet, zapłac gotówką lub online, dowieziemy do domu i biura",
+  "naglowki": [
+   "D r e w n o . O g i e ń . P i z z a . S m a k b e z k o m p r o m i s ó w",
+   "Gdzie jesteśmy?",
+   "Zadzwoń do nas",
+   "Godziny otwarcia",
+   "Zamów online",
+   "Pieprz i Bazylia Kielce"
+  ],
+  "tekst": "Pieprz i Bazylia - Zamów i zapłać online - Pieprz i Bazylia Przejdź do głównej zawartości Zamów online NOWOŚĆ! Więcej Do prawidłowego działania strony wymagane są sessionStorage oraz localStorage . Czy korzystasz z trybu przeglądania prywatnego? Korzystasz z przestarzałej przeglądarki . Prosimy zaktualizować przeglądarkę w celu bezproblemowego korzystania ze strony. Start Strona główna Opinie Menu Promocje Dostawa Galeria Kontakt D r e w n o . O g i e ń . P i z z a . S m a k b e z k o m p r o m ",
+  "sygnaly": [
+   "dowoz",
+   "na-wynos",
+   "nagrody",
+   "wege-opcje",
+   "promocje"
+  ]
+ },
+ {
+  "id": "137c0a81-6424-4fca-9c59-afb70fc5a59a",
+  "nazwa": "Pit Stop Pizza",
+  "miasto": "Rzeszów",
+  "branza": "pizza",
+  "www": "https://www.pitstoppizza.pl",
+  "notatka_osm": "restaurant, kuchnia pizza, tel +48177798000",
+  "tytul": "Pizza Rzeszów - najlepsza pizzeria włoska w Rzeszowie - Pit Stop Pizza",
+  "opis": "Pit Stop Pizza to najlepsza pizzeria w Rzeszowie. Zamawiaj on-line, zbieraj pieczątki i ciesz się zniżkami! Super promocje i szybka dostawa!",
+  "naglowki": [
+   "Pizza Rzeszów - najlepsza pizza w mieście",
+   "Gdzie jesteśmy?",
+   "Zadzwoń do nas",
+   "Godziny otwarcia",
+   "Zamów online",
+   "Dowiedz się więcej o nas"
+  ],
+  "tekst": "Pizza Rzeszów - najlepsza pizzeria włoska w Rzeszowie - Pit Stop Pizza Przejdź do głównej zawartości Zamów online Przerwa świąteczna Więcej Do prawidłowego działania strony wymagane są sessionStorage oraz localStorage . Czy korzystasz z trybu przeglądania prywatnego? Korzystasz z przestarzałej przeglądarki . Prosimy zaktualizować przeglądarkę w celu bezproblemowego korzystania ze strony. Start Opinie Alergeny Obiady Pizza Strefa Dworzysko Jedzenie z dowozem Imprezy okolicznościowe Rzeszów Polity",
+  "sygnaly": [
+   "ma-program-lojalnosciowy",
+   "dowoz",
+   "rezerwacje",
+   "imprezy-catering",
+   "na-wynos",
+   "nagrody",
+   "rodzinna-tradycja",
+   "ogrod-taras",
+   "promocje"
+  ],
+  "rok": "2008"
+ },
+ {
+  "id": "d660dc1a-f73e-4c3b-8ef3-37437ed23fdf",
+  "nazwa": "Pizzeria Dziewiętnastka",
+  "miasto": "Kielce",
+  "branza": "pizza",
+  "www": "https://19pizza.pl",
+  "notatka_osm": "fast_food, kuchnia pasta;pizza",
+  "tytul": "Home Page",
+  "opis": "",
+  "naglowki": [
+   "Pizzeria Dziewiętnastka. Italia na Twoim talerzu.",
+   "Skontaktuj się z nami",
+   "Sekret naszej wyjątkowej pizzy"
+  ],
+  "tekst": "Page 509119219 Facebook Instagram Menu Zamów online O nas Oliwy L'olio! Galeria Kontakt Pizzeria Dziewiętnastka. Italia na Twoim talerzu. Ciasto, sos i pasja prosto z Półwyspu Apenińskiego. Zamów online Skontaktuj się z nami Skontaktuj się z nami w przypadku pytań, wsparcia lub opinii. Jesteśmy tutaj, aby pomóc ci na każdym kroku. Napisz do nas Sekret naszej wyjątkowej pizzy Sekret naszej wyjątkowej pizzy tkwi w idealnie cienkim i chrupiącym cieście . Wyrabiamy je codziennie, używając wyłącznie ",
+  "sygnaly": [
+   "dowoz"
+  ]
+ },
+ {
+  "id": "a51ebfdb-6fce-49f7-993b-78e1936a1a2d",
+  "nazwa": "Pizzeria Felicita",
+  "miasto": "Kielce",
+  "branza": "pizza",
+  "www": "https://pizzeria-felicita-kielce.eatbu.com/",
+  "notatka_osm": "restaurant, kuchnia pizza",
+  "tytul": "Pizzeria Felicita - Kielce | Włoska kuchnia blisko mnie | Rezerwuj teraz",
+  "opis": "Możesz również złożyć zamówienie na wynos / z dostawą do domu | Kielce - Masz ochotę na spokojny, miły wieczór z włoskim jedzeniem w naszej przepięknej restauracji? &bdquo;Pizzeria Felicita&rdquo; ma wszystko, czego potrzebujesz &ndash; wspaniałe drinki, pyszne dania i niesamowitą atmosferę. Przy pi",
+  "naglowki": [
+   "Pizzeria Felicita",
+   "Możesz również złożyć zamówienie na wynos / z dostawą do domu | Kielce",
+   "Włoska szarmancka restauracja z przystępnymi cenami",
+   "Pomożemy Ci zaplanować Twoją prywatną imprezę",
+   "Nasze menu",
+   "Lokalizacja"
+  ],
+  "tekst": "Pizzeria Felicita - Kielce | Włoska kuchnia blisko mnie | Rezerwuj teraz Z miłości do Pizzy...❤ Pizzeria Felicita Rezerwacja Zamów online Możesz również złożyć zamówienie na wynos / z dostawą do domu | Kielce Masz ochotę na spokojny, miły wieczór z włoskim jedzeniem w naszej przepięknej restauracji? &bdquo;Pizzeria Felicita&rdquo; ma wszystko, czego potrzebujesz &ndash; wspaniałe drinki, pyszne dania i niesamowitą atmosferę. Przy pięknej pogodzie nasz urokliwy ogródek zapewnia czysty relaks. Pos",
+  "sygnaly": [
+   "dowoz",
+   "rezerwacje",
+   "sniadania",
+   "na-wynos",
+   "nagrody",
+   "ogrod-taras",
+   "dla-rodzin"
+  ]
+ },
+ {
+  "id": "1e4588c0-0138-42f2-b1a0-8ed5013fac3a",
+  "nazwa": "Pizzeria Fratelli",
+  "miasto": "Radom",
+  "branza": "pizza",
+  "www": "https://pizzafratelli.pl/",
+  "notatka_osm": "restaurant, kuchnia pizza, tel +48 48 363 03 10",
+  "tytul": "Fratelli",
+  "naglowki": [
+   "Fratelli -",
+   "Autentyczna włoska kuchnia we Wrocławiu",
+   "Śniadania po włosku",
+   "Pizza neapolitańska",
+   "Świeże makarony i sosy",
+   "Poznaj nasze menu"
+  ],
+  "tekst": "Fratelli Skip to content Fratelli - Strona główna Zamów Menu O nas Galeria Rezerwacja Kontakt AUTENTYCZNA WŁOSKA KUCHNIA I PIZZA NEAPOLITAŃSKA Z PIECA OPALANEGO DREWNEM. Zamów online Zadzwoń do nas Search for: Search Fratelli Autentyczna włoska kuchnia we Wrocławiu Poznaj smaki Włoch we Fratelli. Pizza neapolitańska z pieca opalanego drewnem, świeże makarony i śniadania serwowane każdego ranka. Śniadania po włosku Puszyste omlety, włoskie cornetto i aromatyczna kawa. Codziennie od rana do 12:00.",
+  "sygnaly": [
+   "dowoz",
+   "rezerwacje",
+   "imprezy-catering",
+   "sniadania",
+   "nagrody",
+   "rodzinna-tradycja"
+  ]
+ },
+ {
+  "id": "7a9b4a0e-ad0d-4c5c-9c60-e1a73c2b7128",
+  "nazwa": "Pizzeria u Chłopa",
+  "miasto": "Kielce",
+  "branza": "pizza",
+  "www": "https://uchlopapizzeria.pl",
+  "notatka_osm": "fast_food, kuchnia pizza",
+  "tytul": "Pizzeria u Chłopa - Kielce",
+  "opis": "Pizzeria u Chłopa - Kielce. Pizza, Przekąski, Sosy, Oliwa. Zamów z dowozem lub odbiorem własnym.",
+  "naglowki": [
+   "Pizzeria u Chłopa - Kielce - Pizzeria u Chłopa - Kielce",
+   "Pizza",
+   "Pizza pół na pół",
+   "Pizza Margherita",
+   "Pizza Szynka",
+   "Pizza Salami"
+  ],
+  "tekst": "Pizzeria u Chłopa - Kielce Pizzeria u Chłopa - Kielce - Pizzeria u Chłopa - Kielce menu Kontakt Pizza 48 Przekąski 2 Sosy 7 Oliwa 3 Napoje 11 PIWO BEZALKOHOLOWE 4 Pizza 48 Przekąski 2 Sosy 7 Oliwa 3 Napoje 11 PIWO BEZALKOHOLOWE 4 Pizza Rozmiary: 32 cm, 45 cm Pizza pół na pół Danie pół na pół Pizza Margherita sos pomidorowy / mozzarella 40,00 zł Pizza Szynka sos pomidorowy / mozzarella / szynka 42,00 zł Pizza Salami sos pomidorowy / mozzarella / salami 43,00 zł Pizza Capricciosa sos pomidorowy / ",
+  "sygnaly": [
+   "dowoz"
+  ]
+ },
+ {
+  "id": "13a29ac7-9b7b-49f2-b7f5-92456109a59a",
+  "nazwa": "Roadway",
+  "miasto": "Kielce",
+  "branza": "pizza",
+  "www": "http://www.roadway.kielce.pl",
+  "notatka_osm": "restaurant, kuchnia pizza, tel +48 604 603 607;+48 660 776 773",
+  "tytul": "NOCLEGI KIELCE - ROADWAY - PIZZA KIELCE - NOCOWANIE - CATERING - GASTRONOMIA",
+  "opis": "Us�ugi hotelowe, nocowanie w kielcach, pizza na telefon, najlepsze dania , prawdziwy piec w�oski",
+  "naglowki": [],
+  "tekst": "NOCLEGI KIELCE - ROADWAY - PIZZA KIELCE - NOCOWANIE - CATERING - GASTRONOMIA --> ul. Prosta 45, 25-385 Kielce tel. 0604-603-607 , 0660-776-773 Pizzeria \"Roadway\" prowadzony jest przez małżeństwo które gastronomią zajmuje się od 1985 roku. Dla swoich klientów oferujemy bogaty wachlaż usług zarówno gastronomiczne , jak również noclegowe. Obiekt usytuowany jest w spokojnej okolicy w pobliżu rezerwatu przyrody \"Wietrznia\" W naszej pizzeri posiadamy prawdziwy piec włoski opalany drewnem, gdzie pizza ",
+  "sygnaly": [
+   "imprezy-catering",
+   "ogrod-taras"
+  ],
+  "rok": "1985"
+ },
+ {
+  "id": "7d642251-fae0-428b-9a24-ab549d824704",
+  "nazwa": "Va Bene",
+  "miasto": "Kielce",
+  "branza": "pizza",
+  "www": "https://www.pizzavabene.pl/",
+  "notatka_osm": "restaurant, kuchnia pizza",
+  "tytul": "Pizza VaBene – Zamów pizzę w Kielcach on-line.",
+  "naglowki": [
+   "Margherita",
+   "Salami",
+   "Prosciutto",
+   "Funghi",
+   "Tomasco",
+   "Diavolo"
+  ],
+  "tekst": "Pizza VaBene – Zamów pizzę w Kielcach on-line. Przejdź do treści Pizza VaBene Zamów pizzę w Kielcach on-line. MENU – Zamów online O nas Galeria Kontakt Telefon: 510 510 020 0 MENU – Zamów online O nas Galeria Kontakt Telefon: 510 510 020 0 Zamów pizzę online 510 510 020 Dostawa Na wynos Wpisz swój adres Lub użyć mojej bieżącej lokalizacji Dodaj swój adres Rozpocznij moje zamówienie 0 &times; Brak produktów w koszyku. Margherita 32,00 zł Sos pomidorowy, Ser (średnia 32cm: 32zł / duża 45cm: 39zł )",
+  "sygnaly": [
+   "dowoz",
+   "na-wynos"
+  ]
+ },
+ {
+  "id": "0008f52f-c6f7-4471-9ff4-6d6eef8891f8",
+  "nazwa": "Włoskie Smaki",
+  "miasto": "Kielce",
+  "branza": "pizza",
+  "www": "https://www.wloskie-smaki.com",
+  "notatka_osm": "restaurant, kuchnia pizza, tel +48 668 186 991",
+  "tytul": "Włoskie Smaki - Zamów i zapłać online - Włoskie Smaki",
+  "opis": "Włoskie Smaki - Zamów przez internet, zapłac gotówką lub online, dowieziemy do domu i biura",
+  "naglowki": [
+   "Z a p r a s z a m y n a W ł o s k i e S m a k i",
+   "Włoskie Smaki Kielce",
+   "Dowiedz się więcej O naszej ofercie",
+   "Oferta",
+   "dowóz ekstra w święta, za pobraniem lub powyżej 3km",
+   "Pizza"
+  ],
+  "tekst": "Włoskie Smaki - Zamów i zapłać online - Włoskie Smaki Przejdź do głównej zawartości Zamów online NOWOŚĆ! Więcej Do prawidłowego działania strony wymagane są sessionStorage oraz localStorage . Czy korzystasz z trybu przeglądania prywatnego? Korzystasz z przestarzałej przeglądarki . Prosimy zaktualizować przeglądarkę w celu bezproblemowego korzystania ze strony. Start O nas Menu Opinie Galeria Kontakt Z a p r a s z a m y n a W ł o s k i e S m a k i Zamów online Start O nas Menu Opinie Galeria Kont",
+  "sygnaly": [
+   "dowoz",
+   "nagrody",
+   "promocje",
+   "ma-aplikacje"
+  ]
+ },
+ {
+  "id": "2fe8fa47-cd33-48de-8df3-d03328311ed4",
+  "nazwa": "Bułka i Kromka",
+  "miasto": "Lublin",
+  "branza": "restauracja",
+  "www": "https://bulkaikromka.pl",
+  "notatka_osm": "adres na stronie to Świdnik a nie Lublin",
+  "tytul": "Home - Bułka i Kromka",
+  "opis": "WITAJ MIŁO CIĘ WIDZIEĆ! Bułka i Kromka to wyjątkowe miejsce na kulinarnej mapie Świdnika i Lublina. Przekraczając jej próg przywita Cię zapach świeżego pieczywa i aromatycznej kawy. Masz ochotę na pyszne śniadanie albo coś na ząb, co doda Ci energii na resztę dnia? Spróbuj naszych kanapek, sałatek, ",
+  "naglowki": [
+   "MIŁO CIĘ WIDZIEĆ!",
+   "Daj się zaskoczyć niepowtarzalnym smakiem w jedynym takim miejscu na Lubelszczyźnie",
+   "MENU",
+   "Przekąski",
+   "Pizza",
+   "Bułki"
+  ],
+  "tekst": "- Bułka i Kromka Przejdź do zawartości Toggle Navigation HOME O NAS PUNKTY PRACA KONTAKT REGULAMINY BUŁKA I PRZYJACIELE Home Krzysztof 2024-08-28T16:01:22+02:00 WITAJ MIŁO CIĘ WIDZIEĆ! Bułka i Kromka to wyjątkowe miejsce na kulinarnej mapie Świdnika i Lublina. Przekraczając jej próg przywita Cię zapach świeżego pieczywa i aromatycznej kawy. Masz ochotę na pyszne śniadanie albo coś na ząb, co doda Ci energii na resztę dnia? Spróbuj naszych kanapek, sałatek, panini oraz pizzy, którą przygotowujemy",
+  "sygnaly": [
+   "sniadania",
+   "nagrody"
+  ],
+  "rok": "2015"
+ },
+ {
+  "id": "e6c7e7fd-2dd1-4e27-b577-1572cd9725d6",
+  "nazwa": "Chapter One by Piotr Kwiatosz",
+  "miasto": "Lublin",
+  "branza": "restauracja",
+  "www": "https://www.chapter1.com.pl",
+  "notatka_osm": "restaurant, tel +48 609 710 310",
+  "tytul": "Chapter One, czyli pierwsza restauracja fine dining w Lublinie",
+  "opis": "Pierwsza restauracja fine dining w Lublinie to wyrafinowane menu, unikatowa forma podania, profesjonalny serwis i wyjątkowa atmosfera...",
+  "naglowki": [
+   "Chapter One",
+   "Zaskakujące menu",
+   "Pierwsza restauracja fine dining w Lublinie",
+   "Kolektyw"
+  ],
+  "tekst": "Chapter One, czyli pierwsza restauracja fine dining w Lublinie Chapter One Aktualności Kolektyw Rezerwacje zamknięte Menu Galeria MIEJSCE INSPIRACJI Kontakt Chapter One Aktualności Kolektyw Rezerwacje zamknięte Menu Galeria MIEJSCE INSPIRACJI Kontakt Chapter One Aktualności Kolektyw Rezerwacje zamknięte Menu Galeria MIEJSCE INSPIRACJI Kontakt Facebook TripAdvisor Instagram Facebook TripAdvisor Instagram Chapter One endBlockComment( $this->getShortcode() ) . \"\\n\";--> Chapter One by Piotr Kwiatosz",
+  "sygnaly": [
+   "rezerwacje"
+  ]
+ },
+ {
+  "id": "3290b86a-dd0c-4f76-84fb-059a0865e2cf",
+  "nazwa": "Ciacho bez Cukru",
+  "miasto": "Lublin",
+  "branza": "restauracja",
+  "www": "https://ciachobezcukru.pl",
+  "tytul": "ciachobezcukru – Wegańskie ciasta bez cukru, bez glutenu, laktozy. Lublin",
+  "naglowki": [
+   "OFERTA",
+   "LOKALIZACJE",
+   "FRANCZYZA",
+   "O nas",
+   "Franczyza",
+   "Feedback"
+  ],
+  "tekst": "ciachobezcukru – Wegańskie ciasta bez cukru, bez glutenu, laktozy. Lublin Close SKLEP O nas Produkty Franczyza Media Blog Kontakt OFERTA O nas Produkty Franczyza Media Blog Kontakt --> POZNAJ CIACHO OFERTA W naszym menu znajdziesz szeroki wybór tortów, ciast, serników, tart, monoporcji, lodów, deserów, freakshaków i innych pysznych słodkości. ZOBACZ LOKALIZACJE Masz ochotę na wyśmienite ciacho i pyszną włoską kawę? Zajrzyj do nas koniecznie! Sprawdź do której cukierni masz najbliżej. ZOBACZ FRAN",
+  "sygnaly": [
+   "nagrody",
+   "kilka-lokali",
+   "wege-opcje"
+  ]
+ },
+ {
+  "id": "dfa33bb1-1d63-44d2-bd3c-be738899cb21",
+  "nazwa": "Crazy Bubble",
+  "miasto": "Lublin",
+  "branza": "restauracja",
+  "www": "https://crazybubble.pl",
+  "notatka_osm": "strona podaje siedzibę firmy w Zabrzu a nie punkt w Lublinie (Vivo)",
+  "tytul": "Crazy Bubble – Bubble Tea, menu i lokalizacje",
+  "opis": "Poznaj Crazy Bubble – największą sieć Bubble Tea w Polsce i Europie. Sprawdź menu, produkty, lokalizacje, aplikację oraz ofertę franczyzową.",
+  "naglowki": [
+   "Crazy Bubble największa sieć Bubble Tea w Polsce i Europie!",
+   "Dlaczego jak Bubble Tea, to tylko Crazy Bubble?",
+   "Stwórz swój idealny Bubble Tea",
+   "Azjatycka jakość i oryginalność",
+   "Nasza społeczność rośnie razem z nami",
+   "Znajdź lokal Crazy Bubble"
+  ],
+  "tekst": "Crazy Bubble – Bubble Tea, menu i lokalizacje Przejdź do treści Popularne Kategorie Nic nie znaleziono :( Zobacz wszystko Produkty Crazy Bubble Dołącz do Crazy Bubble Franczyza Crazy Bubble Partner Crazy Bubble Crazy Bubble Lokalizacje Kontakt Aplikacja CrazyOnTour Food Truck CrazyCan Sklep bubbletea.pl Produkty Crazy Bubble Dołącz do Crazy Bubble Franczyza Crazy Bubble Partner Crazy Bubble Crazy Bubble Lokalizacje Kontakt Aplikacja CrazyOnTour Food Truck CrazyCan Sklep bubbletea.pl Produkty Cra",
+  "sygnaly": [
+   "kilka-lokali"
+  ]
+ },
+ {
+  "id": "e1458a85-5362-4b66-be90-cd522ff9f500",
+  "nazwa": "Dirty Joe",
+  "miasto": "Lublin",
+  "branza": "restauracja",
+  "www": "https://dirtyjoe.pl",
+  "tytul": "Dirty Joe – Pierwszy w Polsce American BBQ Pub",
+  "naglowki": [
+   "American BBQ Pub",
+   "Mówimy w good food language",
+   "Smak Ameryki bez jet laga",
+   "Book’nij stolik",
+   "Call me Dirty Joe",
+   "Żeberka"
+  ],
+  "tekst": "Dirty Joe – Pierwszy w Polsce American BBQ Pub Skip to content Dirty Deal Menu Promocje O nas Grupy Kontakt Rezerwacja Menu Dirty Deal Menu Promocje O nas Grupy Kontakt Rezerwacja DIRTY DEAL ★ PON-PT 12:00-16:00 ★ CODZIENNIE INNY DEAL ★ JEDEN DEAL DLA CIEBIE ★ DIRTY DEAL ★ PON-PT 12:00-16:00 ★ CODZIENNIE INNY DEAL ★ JEDEN DEAL DLA CIEBIE ★ Od 23.11 Dirty Deal Sprawdź, co dziś wpada! od 29 ,90 zł Pon-pt w godz. 12:00-16:00 Sprawdź deal &rarr; American BBQ Pub Rezerwuj stolik Mówimy w good food la",
+  "sygnaly": [
+   "rezerwacje",
+   "nagrody",
+   "rodzinna-tradycja",
+   "rzemieslnicze",
+   "promocje"
+  ]
+ },
+ {
+  "id": "774248da-4ec2-469d-8168-a3f8f754f568",
+  "nazwa": "Dobra Rybka, Smażalnia Ryb",
+  "miasto": "Lublin",
+  "branza": "restauracja",
+  "www": "https://dobrarybka.pl/",
+  "notatka_osm": "restaurant, kuchnia fish;fish_and_chips, tel +48515571194",
+  "tytul": "dobrarybka.pl: przechwytywanie domeny | TakeDomain.pl",
+  "opis": "Czekasz, aż dobrarybka.pl wróci na rynek? Zgłoś ją w TakeDomain.pl. Zlecenie nic nie kosztuje.",
+  "naglowki": [
+   "dobrarybka .pl",
+   "Domena dobrarybka.pl została przechwycona przez TakeDomain.pl"
+  ],
+  "tekst": "dobrarybka.pl: przechwytywanie domeny | TakeDomain.pl Take omain .pl Jak to działa Aukcje Cennik FAQ Otwórz menu Domena dobrarybka .pl Domena dobrarybka.pl została przechwycona przez TakeDomain.pl Przechwyciliśmy ją dla naszego klienta. Takie domeny możesz łapać także dla siebie. Przechwytuj inne domeny Take omain .pl Przechwytujemy wygasające domeny .pl i przekazujemy je nabywcom. Część Take Group. kontakt@takedomain.pl Przechwytywanie Jak to działa Aukcje Cennik Pytania i odpowiedzi Firma O na",
+  "sygnaly": [
+   "promocje"
+  ]
+ },
+ {
+  "id": "399a9fb1-2012-4546-9422-1631ac37fdfb",
+  "nazwa": "Dworek Staropolski",
+  "miasto": "Lublin",
+  "branza": "restauracja",
+  "www": "https://dworekstaropolski.com.pl",
+  "notatka_osm": "restaurant, kuchnia regional, tel +48 503 050 404",
+  "tytul": "DWOREK STAROPOLSKI - restauracja w Lublinie, restauracja Lublin",
+  "opis": "DWOREK STAROPOLSKI - Restauracja w Lublinie, restauracje w Lublinie, przyjęcia okolicznościowe, wesela, sala weselna,catering Lublin,dancingi",
+  "naglowki": [
+   "Witamy w Dworku Staropolskim",
+   "Zapraszamy Państwa w kulinarną podróż",
+   "Niezapomniane przyjęcia weselne",
+   "Catering w plenerze i w lokalu",
+   "Restauracja",
+   "Catering"
+  ],
+  "tekst": "DWOREK STAROPOLSKI - restauracja w Lublinie, restauracja Lublin Home Restauracja Menu Catering Wesela Kontakt Home Restauracja Menu Catering Wesela Kontakt Witamy w Dworku Staropolskim Zapraszamy Państwa w kulinarną podróż Niezapomniane przyjęcia weselne Catering w plenerze i w lokalu AKTUALNOŚCI WIRTUALNY SPACER DANCINGI Restauracja Nasza kuchnia, w stylu Staropolskim, opiera się na świeżych, regionalnych produktach, z których układamy naszą kartę dań. Staramy się znaleźć takie owoce i warzywa,",
+  "sygnaly": [
+   "imprezy-catering"
+  ]
+ },
+ {
+  "id": "2fdb79a8-8cbe-49d7-965b-6dd72bcb7abb",
+  "nazwa": "EncePence Pizzeria",
+  "miasto": "Lublin",
+  "branza": "restauracja",
+  "www": "https://encepence-pizza.pl",
+  "tytul": "EncePence | Pizzeria and Pub Lublin | Pizza Lublin - GŁÓWNA",
+  "opis": "Ence Pence - Pub & Pizzeria - Lublin. Pizza na terenie miasta Lublin, która na pewno zyska Twoje uznanie. Zawsze świeże i najwyższej jakości składniki. Zapraszamy również na pyszne makarony i sałatki. Promocje, dowóz na terenie Lublina, płatności kartą. Zamów : 81 444 96 00",
+  "naglowki": [
+   "Zjedz smacznie w 3 prostych krokach!",
+   "Informacje:",
+   "Kontakt:",
+   "Lokalizacja:",
+   "UWAGA! Ten serwis używa cookies i podobnych technologii."
+  ],
+  "tekst": "EncePence | Pizzeria and Pub Lublin | Pizza Lublin - GŁÓWNA strona GŁÓWNA telefoniczne PROMOCJE pyszne MENU elegancki Lokal mily Kontakt TOP Zamowienia online dostepne! Zapraszamy do menu TOP Zjedz smacznie w 3 prostych krokach! Zamów pizzę: 81 444 96 00 Czekaj na szybką dostawę Ciesz się wyśmienitym smakiem! Godziny otwarcia ul. Kaprysowa 2: poniedziałek/czwartek - 11 00 : 23 00 (kuchnia do 22:00) piątek - 11 00 : 24 00 (kuchnia do 23:00) sobota - 12 00 : 24 00 (kuchnia do 23:00) niedziela - 12",
+  "sygnaly": [
+   "dowoz",
+   "imprezy-catering",
+   "promocje"
+  ]
+ },
+ {
+  "id": "c60505c1-3c78-456a-95a0-eeb464902d93",
+  "nazwa": "Fabryka Kultury Zgrzyt",
+  "miasto": "Lublin",
+  "branza": "restauracja",
+  "www": "https://zgrzyt.info",
+  "notatka_osm": "pub",
+  "tytul": "Fabryka Kultury Zgrzyt -koncerty, stand-upy",
+  "opis": "Fabryka Kultury Zgrzyt — niezależny klub muzyczny, Lublin. Najbliższe koncerty: SHATAQS, Czarny Ziutek z Killerami, Mariusz Kałamaga w programie \"Mamo! Papier się…",
+  "naglowki": [
+   "ZGRZYT",
+   "Rockowy Sylwester w Zgrzycie",
+   "BOKKA",
+   "Maciej Brudzewski - w programie \"Podaj Dalej\"",
+   "Najbliższe wydarzenia"
+  ],
+  "tekst": "Fabryka Kultury Zgrzyt -koncerty, stand-upy SHATAQS · 10 GRU CZARNY ZIUTEK Z KILLERAMI · 12 GRU MARIUSZ KAŁAMAGA W PROGRAMIE \"MAMO! PAPIER SIĘ KOŃCZY\" · 17 GRU LEJ MI PÓŁ + INSEKT + LOST IN YOU · 18 GRU THE OUTLAWZ - LINIASSTY BIRTHDAY · 19 GRU ROCKOWY SYLWESTER W ZGRZYCIE · 31 GRU WIJ + FERTILE HUMP + WOLFPACK HEADING NOWHERE · 09 STY DZIWNA WIOSNA · 16 STY SHATAQS · 10 GRU CZARNY ZIUTEK Z KILLERAMI · 12 GRU MARIUSZ KAŁAMAGA W PROGRAMIE \"MAMO! PAPIER SIĘ KOŃCZY\" · 17 GRU LEJ MI PÓŁ + INSEKT + L",
+  "sygnaly": [],
+  "rok": "2013"
+ },
+ {
+  "id": "4834f058-9a8d-4f4c-9501-97bf3685663d",
+  "nazwa": "Galeria Smaku",
+  "miasto": "Lublin",
+  "branza": "restauracja",
+  "www": "https://galeriasmaku.pl/",
+  "notatka_osm": "restaurant, tel +48814725151",
+  "tytul": "Galeria Smaku – Zdrowszy wybór",
+  "naglowki": [
+   "Zdrowszy wybór",
+   "Galeria Smaku w Lublinie",
+   "Jesteśmy restauracją samoobsługową przy ul. Okopowej 5.",
+   "✔ Obiady na wagę ✔ Catering lokalny ✔ Zupy i przetwory w słoikach",
+   "Za co pokochasz Galerię Smaku",
+   "Widzisz, co nakładasz na talerz"
+  ],
+  "tekst": "Smaku – Zdrowszy wybór Przeskocz do treści Menu Menu Menu Start Menu na dziś Obiady dla grup Catering Kontakt Promocja Menu Start Menu na dziś Obiady dla grup Catering Kontakt Promocja Zdrowszy wybór MENU NA DZIŚ Zamów CATERING Zamów OBIAD DLA GRUPY Galeria Smaku w Lublinie Jesteśmy restauracją samoobsługową przy ul. Okopowej 5. Sprawdź, jak dojechać ✔ Obiady na wagę ✔ Catering lokalny ✔ Zupy i przetwory w słoikach 💸 STAŁE ZNIŻKI –50% na wszystko po 17:30 –50% na obiad dziecka do 15 r.ż. z rodz",
+  "sygnaly": [
+   "imprezy-catering",
+   "na-wynos",
+   "rodzinna-tradycja",
+   "wege-opcje",
+   "promocje"
+  ]
+ },
+ {
+  "id": "71279ae0-2584-4ed4-8a8e-2cd7a87649ce",
+  "nazwa": "Manekin",
+  "miasto": "Lublin",
+  "branza": "restauracja",
+  "www": "https://manekin.pl",
+  "notatka_osm": "restaurant, tel +48 603873580",
+  "tytul": "Home - Manekin",
+  "opis": "BOGATE SMAKI I NIEPOWTARZALNE WNĘTRZA.KAŻDY MA SWÓJ ODRĘBNY CHARAKTER.MANEKIN TO COŚ WIĘCEJ NIŻ JEDZENIE, TO STYL BYCIA.POSZUKAJ SWOJEGO ULUBIONEGO ... NASZE LOKALE Nasze lokale ODKRYJ SEKRETY WNĘTRZ I ZAPOZNAJ SIĘ Z NASZYM NALEŚNIKOWYM MENU W MANEKINACH W CAŁEJ POLSCE. SŁODKO CZY WYTRAWNIE? KTÓREGO",
+  "naglowki": [
+   "Bydgoszcz – Focha",
+   "Bydgoszcz – Gdańska",
+   "Gdańsk – Aleja Grunwaldzka",
+   "Gdynia – Zygmuntowska",
+   "Łódź – 6 sierpnia",
+   "Łódź – Sienkiewicza"
+  ],
+  "tekst": "- Manekin Main Menu Współpraca Manekin dla dzieci Naleśnikarnie Bydgoszcz Focha Gdańska Łódź 6 sierpnia Sienkiewicza Sienkiewicza – sala konferencyjna Gdańsk Aleja Grunwaldzka Warszawa Marszałkowska Plac Konstytucji Opole Plac Wolności Toruń Gagarina Wysoka Rynek Staromiejski Poznań Kwiatowa Mickiewicza Gdynia Zygmuntowska Szczecin Rayskiego Lublin Narutowicza Olsztyn Stare Miasto Dostawa Kariera Kontakt BOGATE SMAKI I NIEPOWTARZALNE WNĘTRZA. KAŻDY MA SWÓJ ODRĘBNY CHARAKTER. MANEKIN TO COŚ WIĘCE",
+  "sygnaly": [
+   "dowoz",
+   "kilka-lokali",
+   "dla-rodzin"
+  ]
+ },
+ {
+  "id": "dd483e12-3cd5-4954-8ea1-f16936081530",
+  "nazwa": "Munchies",
+  "miasto": "Lublin",
+  "branza": "restauracja",
+  "www": "https://www.munchies.pl",
+  "tytul": "Munchies Lublin - Zamów i zapłać online - Munchies Lublin",
+  "opis": "Munchies Lublin - Zamów przez internet, zapłac gotówką lub online, dowieziemy do domu i biura",
+  "naglowki": [
+   "Gdzie jesteśmy?",
+   "Zadzwoń do nas",
+   "Godziny otwarcia",
+   "Zamów online",
+   "Lublin Munchies",
+   "Głodny? Zobacz Nasza oferta"
+  ],
+  "tekst": "Munchies Lublin - Zamów i zapłać online - Munchies Lublin Przejdź do głównej zawartości Zamów online Burrito Weekend Więcej Do prawidłowego działania strony wymagane są sessionStorage oraz localStorage . Czy korzystasz z trybu przeglądania prywatnego? Korzystasz z przestarzałej przeglądarki . Prosimy zaktualizować przeglądarkę w celu bezproblemowego korzystania ze strony. Home Menu Dostawa Rezerwacja Galeria Catering Kontakt Zamów online Home Menu Dostawa Rezerwacja Galeria Catering Kontakt &tim",
+  "sygnaly": [
+   "dowoz",
+   "rezerwacje",
+   "imprezy-catering",
+   "nagrody",
+   "promocje"
+  ]
+ },
+ {
+  "id": "8b075ad8-70cc-46ca-856d-b96dc0034bed",
+  "nazwa": "Nocny Portier",
+  "miasto": "Lublin",
+  "branza": "restauracja",
+  "www": "https://nocnyportier.pl",
+  "notatka_osm": "miasto nie podane wprost na stronie ale adres (Jana Gilasa 1) wskazuje Lublin",
+  "tytul": "Nocny Portier - Cocktail Bar Lublin",
+  "opis": "Koktajl bar w samym sercu Lublina | Autorskie koktajle | klasyki | Szeroki wybór alkoholi",
+  "naglowki": [
+   "Nasze koktajle",
+   "Kontakt"
+  ],
+  "tekst": "Nocny Portier - Cocktail Bar Lublin O nas Nasze koktajle Menu Alkoholowe Newsy Wynajmij salę Kontakt O nas Koktajle Menu Alkoholowe Newsy Wynajmij Kontakt Scroll Pyszne jedzenie. Jak dla mnie pizza w Pelier jest nr 1 w Lublinie. Drinki i kawa z chmurką robią wrażenie. Piękny wystrój! Wszystko dopracowane w najmniejszych szczegółach. Genialne miejsce, z wyśmienitymi daniami, atmosferą i przemiłą obsługą! Wisienką na torcie jest coctail bar ukryty na niższym poziomie. Będziemy tam wracać jak tylko",
+  "sygnaly": [
+   "sniadania",
+   "nagrody"
+  ]
+ },
+ {
+  "id": "a1b9500a-64e4-4d74-b44e-7792d6f65a82",
+  "nazwa": "Olimp",
+  "miasto": "Lublin",
+  "branza": "restauracja",
+  "www": "https://www.olimprest.pl",
+  "notatka_osm": "restaurant, kuchnia european",
+  "tytul": "Strona główna - Olimp",
+  "opis": ". . . . . Stała cena za 100 g 1. Nałóż na talerz 2. Zważ swój posiłek 3. Jedz to, co lubisz Aktualna kampaniatematyczna Znajdź nas Jesteśmy wszędzie tam, gdzie potrzebujesz szybko coś przekąsić - w galeriach handlowych, biurowcach oraz przy dworcach PKP i PKS w całej Polsce. Skorzystaj z wyszukiwark",
+  "naglowki": [
+   "Stała cena za 100 g",
+   "1. Nałóż na talerz",
+   "2. Zważ swój posiłek",
+   "3. Jedz to, co lubisz",
+   "Aktualna kampania tematyczna",
+   "Znajdź nas"
+  ],
+  "tekst": "- Olimp Restauracje O nas Newsy Przepisy Franczyza Kariera Catering Powrót . . . . . Stała cena za 100 g 1. Nałóż na talerz 2. Zważ swój posiłek 3. Jedz to, co lubisz Aktualna kampania tematyczna Znajdź nas Jesteśmy wszędzie tam, gdzie potrzebujesz szybko coś przekąsić - w galeriach handlowych, biurowcach oraz przy dworcach PKP i PKS w całej Polsce. Skorzystaj z wyszukiwarki, by sprawdzić gdzie mieści się najbliższy dla Ciebie Olimp. Wpisz miasto Promień 1km 5km 10km 25km 50km 75km 100km 150km 2",
+  "sygnaly": [
+   "imprezy-catering",
+   "nagrody",
+   "promocje"
+  ]
+ }
+]

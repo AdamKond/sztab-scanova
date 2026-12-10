@@ -6,9 +6,10 @@
 import { useState } from "react";
 import { buttonClass } from "@/components/ui/Button";
 import { copyToClipboard } from "@/components/crm/CopyTextButton";
-import { REPLIES } from "@/lib/crm/dm-copy";
+import { repliesFor, type ReplyChannel } from "@/lib/crm/dm-copy";
 
-export default function ReplyKit() {
+export default function ReplyKit({ channel = "dm" }: { channel?: ReplyChannel }) {
+  const replies = repliesFor(channel);
   const [openKey, setOpenKey] = useState<string | null>(null);
   const [copiedKey, setCopiedKey] = useState<string | null>(null);
 
@@ -23,7 +24,7 @@ export default function ReplyKit() {
 
   return (
     <ul className="-mx-2 divide-y divide-line/70">
-      {REPLIES.map((r) => {
+      {replies.map((r) => {
         const open = openKey === r.key;
         return (
           <li key={r.key} className="px-2 py-2.5">
@@ -34,7 +35,10 @@ export default function ReplyKit() {
                 className="min-w-0 flex-1 text-left"
                 aria-expanded={open}
               >
-                <div className="text-[14px] font-semibold text-ink">{r.label}</div>
+                <div className="text-[14px] font-semibold text-ink">
+                  {r.label}
+                  {r.channel !== channel ? <span className="ml-1.5 text-[11px] font-medium text-ink-3">{r.channel === "mail" ? "mail" : "IG"}</span> : null}
+                </div>
                 <div className="truncate text-[12.5px] text-ink-2">{r.when}</div>
               </button>
               <button

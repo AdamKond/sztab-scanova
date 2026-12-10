@@ -169,31 +169,37 @@ describe("countFollowupsDue / followupQueue / blitzCounts", () => {
 describe("teksty DM", () => {
   it("pierwszy DM: bez linku, z 14 dniami za darmo, opiniami Google i słowem „KARTA”", () => {
     const text = firstDmText(row({ niche: "pizza" }));
-    expect(text.length).toBeLessThan(800);
+    expect(text.length).toBeLessThan(900);
     expect(text).not.toMatch(/https?:|\.tech|\.pl\b/);
     expect(text).toMatch(/Adam$/);
     expect(text).toContain("za darmo");
-    expect(text).toContain("200");
+    expect(text).toContain("80 nowych opinii");
     expect(text).toContain("Google");
     expect(text).toContain("„KARTA”");
-    expect(text).not.toMatch(/Świdnik|Lublin/);
     expect(text).toContain("?");
-    expect(text).not.toContain("5 minut");
+    expect(text).not.toContain("200");
   });
 
-  it("hook o opiniach otwiera wiadomość, tekst ma akapity", () => {
-    expect(firstDmText(row({ niche: "pizza" })).split("\n\n").length).toBeGreaterThan(3);
-    expect(firstDmText(row({ niche: "pizza" }))).toMatch(/^Cześć! 👋 Zbieramy restauracjom nawet 200 nowych opinii/);
+  it("pierwsze zdanie pod lokal: HOOK z Bazy otwiera wiadomość, bez hooka zdanie z niszy", () => {
+    const withHook = firstDmText(row({ niche: "pizza", dm_text: "HOOK: Wasza neapolitańska to legenda na Czubach" }));
+    expect(withHook).toMatch(/^Cześć! 👋 Wasza neapolitańska to legenda na Czubach\./);
+    expect(withHook.split("\n\n").length).toBeGreaterThan(3);
+    const pizza = firstDmText(row({ niche: "pizza" }));
+    const cafe = firstDmText(row({ niche: "kawiarnia" }));
+    expect(pizza).toMatch(/^Cześć! 👋 Piszę, bo pizzeria/);
+    expect(cafe).toMatch(/^Cześć! 👋 Piszę, bo kawiarnia/);
+    expect(pizza.split("\n\n").slice(1).join()).toBe(cafe.split("\n\n").slice(1).join());
+    // Stary długi tekst z zasiewu (bez prefiksu HOOK:) jest ignorowany.
+    expect(firstDmText(row({ niche: "pizza", dm_text: "Cześć Pizza Lover! Piątkowa..." }))).toBe(pizza);
   });
 
-  it("jeden tekst dla wszystkich: nisza ani hook z researchu go nie zmieniają", () => {
-    const plain = firstDmText(row({ niche: "pizza" }));
-    expect(firstDmText(row({ niche: "kawiarnia" }))).toBe(plain);
-    expect(firstDmText(row({ niche: "food truck" }))).toBe(plain);
-    expect(firstDmText(row({ niche: "restauracja" }))).toBe(plain);
-    expect(firstDmText(row({ niche: "pizza", dm_text: "HOOK: Wasza neapolitańska to legenda na Czubach." }))).toBe(plain);
-    // Stary długi tekst z zasiewu też jest ignorowany.
-    expect(firstDmText(row({ niche: "pizza", dm_text: "Cześć Pizza Lover! Piątkowa..." }))).toBe(plain);
+  it("lokal po mailu dostaje krótszy DM nawiązujący do maila", () => {
+    const now = new Date("2026-12-10T10:00:00Z");
+    const text = firstDmText(row({ niche: "pizza", dm_text: "HOOK: Pizza z pieca na drewno" }), "2026-12-08T09:00:00Z", now);
+    expect(text).toMatch(/^Cześć! 👋 Wysłałem Wam we wtorek maila/);
+    expect(text).toContain("Pizza z pieca na drewno.");
+    expect(text).toContain("„KARTA”");
+    expect(text.length).toBeLessThan(firstDmText(row({ niche: "pizza" })).length);
   });
 
   it("follow-up prosi o jedno słowo i zostawia wyjście", () => {
