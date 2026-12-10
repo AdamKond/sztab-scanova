@@ -82,8 +82,8 @@ describe("treści maili", () => {
     expect(t).toContain(ctx.unsubscribeUrl);
   });
   it("lokal z Lublina dostaje 'piszę z Lublina', spoza nie", () => {
-    expect(firstMailAsk(ctx)).toContain("piszę z Lublina");
-    expect(firstMailAsk({ ...ctx, city: "Warszawa" })).not.toContain("piszę z Lublina");
+    expect(firstMailAsk(ctx)).toContain("z Lublina");
+    expect(firstMailAsk({ ...ctx, city: "Warszawa" })).not.toContain("z Lublina i");
   });
   it("wariant oferta ma link na /restauracje z nazwą i branżą", () => {
     expect(firstMailOffer(ctx)).toContain("scanova.tech/restauracje?l=Pizzeria+Rykowisko&b=pizzeria");

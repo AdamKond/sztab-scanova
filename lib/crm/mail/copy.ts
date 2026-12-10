@@ -120,7 +120,7 @@ export function firstMailAsk(ctx: MailContext): string {
   const first = openerSentence(ctx);
   return [
     "Dzień dobry,",
-    `${first} ${near ? "Piszę z Lublina, p" : "P"}rowadzę Scanovę: robimy lokalom takim jak ${ctx.name} kartę stałego gościa w telefonie. ` +
+    `${first} ${near ? "Jestem z Lublina i prowadzę" : "Prowadzę"} Scanovę: robimy lokalom takim jak ${ctx.name} kartę stałego gościa w telefonie. ` +
       `Gość skanuje kod przy kasie, karta wpada mu do Apple lub Google Wallet (bez żadnej aplikacji), zbiera pieczątki ` +
       `i wraca po nagrodę, a karta sama prosi zadowolonych gości o opinię w Google.`,
     `W jednej restauracji w Lublinie dało to ${NUMBERS.reviewsFirstMonth}, a ${NUMBERS.returnRate}. Korzystają z tego m.in. ${PROOF}.`,
@@ -128,9 +128,7 @@ export function firstMailAsk(ctx: MailContext): string {
       (near ? " Mogę też wpaść na 10 minut i pokazać na Waszym telefonie." : ""),
     `Pozdrawiam\n${SIGNATURE(ctx)}`,
     FOOTER(ctx),
-  ]
-    .join("\n\n")
-    .replace("Piszę z Lublina, prowadzę", "piszę z Lublina, prowadzę");
+  ].join("\n\n");
 }
 
 /** Mail #1, wariant "oferta" (tekst alternatywny dla HTML; wariant C z docs/mail-zimny.md). */
@@ -158,7 +156,7 @@ export function firstMailOffer(ctx: MailContext): string {
 export function followupMail(ctx: MailContext): string {
   return [
     "Dzień dobry,",
-    `podbijam, bo wiem, jak wygląda skrzynka w gastronomii. Jedno zdanie: karta ${ctx.name} w telefonie gościa, ` +
+    `podbijam, bo wiem, jak wygląda skrzynka w gastronomii. Jedno zdanie: Wasza karta stałego gościa w telefonie, ` +
       `pieczątki za wizyty, a opinie w Google zbierają się same (${NUMBERS.reviewsFirstMonth} w jednej restauracji w Lublinie). ` +
       `${NUMBERS.trial[0].toUpperCase()}${NUMBERS.trial.slice(1)}.`,
     `Podesłać minutowy film? Wystarczy odpisać „${KEYWORD}”.`,

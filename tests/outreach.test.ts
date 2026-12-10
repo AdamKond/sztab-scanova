@@ -194,12 +194,12 @@ describe("treści z pierwszym zdaniem", () => {
     expect(t).toContain("80 nowych opinii w Google w pierwszy miesiąc");
     expect(t).toContain("co trzeci gość z kartą wrócił");
     expect(t).not.toContain("200");
-    expect(t).toContain("piszę z Lublina");
+    expect(t).toContain("Jestem z Lublina");
     expect(wordCount(t.split("Jeśli nie chcecie")[0])).toBeLessThan(145);
     expect(t.split("Jeśli nie chcecie")[0]).not.toMatch(/https?:\/\//);
     const far = firstMailAsk({ ...ctx, city: "Kraków", opener: null });
     expect(far).toMatch(/^Dzień dobry,\n\nPiszę, bo pizzeria/);
-    expect(far).not.toContain("Lublina, p");
+    expect(far).not.toContain("Jestem z Lublina");
     expect(far).toContain("Prowadzę Scanovę");
   });
 
