@@ -1,6 +1,6 @@
 # START — jak wrócić do pracy na nowym komputerze
 
-Ostatnia aktualizacja: 2026-12-10 (przebudowa pod pozyskiwanie klientów: personalizacja, Telefony, odprawa). Autor notatek: Claude (sesja 21–22 września 2026).
+Ostatnia aktualizacja: 2026-12-27 (wspólna Tablica dla Adama i Oliwiera). Autor notatek: Claude (sesja 21–22 września 2026).
 
 ## 1. Nowy komputer w 10 minut
 
@@ -99,6 +99,19 @@ Decyzja Adama: outreach spersonalizowany pod KAŻDY lokal, trzy kanały naraz, w
 - **Odpowiedzi mailowe** w karcie rozmowy (`repliesFor("mail")`, forma Państwo, dwa terminy, cennik 99/199); stare DM-owe ceny 250/339 usunięte.
 - **Odprawa** `GET /api/cron/odprawa` (cron 7:30 dni robocze, `vercel.json`): mail do `STAFF_EMAILS` (albo `BRIEF_TO`) z rozmowami, telefonami, DM-ami i stanem maili. Treść: `lib/crm/outreach/brief.ts`.
 - Testy: `tests/outreach.test.ts` (+ zaktualizowane blitz/mail). Deploy: push na `main` (10.12 zrobiony).
+
+## 3b. Tablica (2026-12-27): wspólne miejsce Adama i Oliwiera
+
+Ekran `/tablica` (druga pozycja w nawigacji). Obie osoby edytują wszystko; strona co 20 s dociąga zmiany drugiej osoby
+(`components/tablica/LiveRefresh.tsx`, pauza, gdy ktoś pisze w polu). Bez nowej migracji — tabele z 002/003, dotąd nieużywane:
+- **Plan i ustalenia** = `crm_notes` (markdown, kolejność ↑↓, „kto zmienił, kiedy”) + **Cele** = `sales_goals` z postępem z systemu
+  (płacący, piloty, demo i kontakty z decydentem z historii etapów w oknie celu). Aktywny cel zasila pierwszy kafelek na Dziś (`activeGoal`).
+- **Zadania** = `crm_tasks`: kolumny Adam / Oliwier / wspólne, odhaczanie, termin, „ważne”; otwarte zadania osoby pokazują się na Dziś.
+- **Treści** = `crm_content`: tablica pomysł → zaakceptowane → do nagrania → nagrane → opublikowane; karta z kanałem, datą, scenariuszem, wyświetleniami i zapytaniami.
+- **Spotkania**: przycisk „Nowe spotkanie” tworzy notatkę „Spotkanie DD.MM.RRRR” z tabelą liczb z systemu (klienci, rozmowy, maile, DM-y,
+  telefony, zadania) i sekcjami decyzje/zadania (`lib/crm/board/meeting.ts`); protokoły rozpoznawane po tytule (`isMeetingNote`).
+- Osoby: `lib/crm/board/people.ts` (e-maile → Adam/Oliwier). Akcje: `lib/crm/board/actions.ts`. Zasiew: `scripts/zasiej-tablice.ts`
+  (27.12: cel „2 płacących klientów do 31.01.2027”, notatka „Plan na styczeń 2027”, 6 zadań startowych).
 
 ## 4. Co jest do zrobienia (po stronie Adama)
 

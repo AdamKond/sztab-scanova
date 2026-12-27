@@ -1,6 +1,6 @@
 "use client";
 
-// Nawigacja — siedem ekranów, nic więcej. Client component, bo aktywny stan
+// Nawigacja — osiem ekranów, nic więcej. Client component, bo aktywny stan
 // liczymy z usePathname().
 import { usePathname } from "next/navigation";
 import type { SVGProps } from "react";
@@ -83,8 +83,18 @@ function IconPhone(props: IconProps) {
   );
 }
 
+function IconBoard(props: IconProps) {
+  return (
+    <svg {...iconBase(props)}>
+      <rect x="3.5" y="4.5" width="17" height="15" rx="2.5" />
+      <path d="M8 9h8M8 12.5h5M3.5 16h17" />
+    </svg>
+  );
+}
+
 export const icons = {
   today: IconToday,
+  board: IconBoard,
   chat: IconChat,
   star: IconStar,
   grid: IconGrid,
@@ -104,6 +114,7 @@ export type NavItem = {
 /** Model nawigacji — współdzielony przez Sidebar (desktop) i MobileNav. */
 export const navItems: NavItem[] = [
   { href: "/", label: "Dziś", icon: "today" },
+  { href: "/tablica", label: "Tablica", icon: "board" },
   { href: "/rozmowy", label: "Rozmowy", icon: "chat" },
   { href: "/klienci", label: "Klienci", icon: "star" },
   { href: "/baza", label: "Baza", icon: "grid" },

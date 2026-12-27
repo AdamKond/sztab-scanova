@@ -23,26 +23,34 @@ import { mailboxInfos } from "@/lib/mail/accounts";
 import { callQueue, callsMadeToday, DAILY_CALL_TARGET } from "@/lib/crm/outreach/calls";
 import { openerOf } from "@/lib/crm/outreach/opener";
 import { linkChannels } from "@/lib/crm/outreach/sequence";
+import { activeGoal, listTasks } from "@/lib/crm/board/queries";
+import { personKey } from "@/lib/crm/board/people";
+import { GOAL_METRIC_LABELS } from "@/lib/crm/constants";
 
 const WEEKDAYS = ["niedziela", "poniedziałek", "wtorek", "środa", "czwartek", "piątek", "sobota"];
 
-/** Cel na najbliższe tygodnie (decyzja Adama 2026-12-10): 2 płacących klientów do końca grudnia. */
-const GOAL = { clients: 2, deadline: "2026-12-30" };
+/** Cel domyślny, gdy na Tablicy nie ma żadnego (decyzja Adama 2026-12-10). Cel edytuje się na Tablicy. */
+const DEFAULT_GOAL = { name: "2 płacących klientów", metric: "platni_klienci" as const, target_value: 2, ends_on: "2026-12-30" };
 
 export default async function DzisPage() {
   const user = await requireStaff();
   const nowDate = new Date();
-  const [leads, blitz, mailRows, mailSettings, mailToday] = await Promise.all([
+  const today = warsawToday(nowDate);
+  const [leads, blitz, mailRows, mailSettings, mailToday, goal, tasks] = await Promise.all([
     listLeads(),
     listDmBlitz(),
     listMailQueue(),
     getMailSettings(),
     todayStats(nowDate),
+    activeGoal(today),
+    listTasks(),
   ]);
 
   const now = nowDate.getTime();
-  const today = warsawToday(nowDate);
   const email = user.email ?? "";
+  const me = personKey(email);
+  const myTasks = tasks.filter((t) => t.status === "otwarte" && (!t.assigned_to || personKey(t.assigned_to) === me));
+  const myTasksDue = myTasks.filter((t) => t.due_at && warsawDateOf(t.due_at) <= today);
 
   const due = conversationsDue(leads, today, warsawDateOf);
   const followups = followupQueue(blitz, now);
@@ -52,7 +60,9 @@ export default async function DzisPage() {
   const clients = leads.filter(isClient).length;
   const paying = leads.filter((l) => l.status === "platny_klient").length;
   const weekday = WEEKDAYS[nowDate.getDay()];
-  const daysLeft = daysBetween(today, GOAL.deadline);
+  const GOAL = goal ?? DEFAULT_GOAL;
+  const goalValue = GOAL.metric === "platni_klienci" ? paying : GOAL.metric === "piloty" ? clients : null;
+  const daysLeft = daysBetween(today, GOAL.ends_on);
 
   const links = linkChannels(mailRows, blitz);
   const mailSentFor: Record<string, string> = {};
@@ -68,20 +78,33 @@ export default async function DzisPage() {
 
   return (
     <>
-      <Topbar title="Dziś" subtitle={`${weekday}, ${fullDate(today)} · do ${fullDate(GOAL.deadline)} zostało ${daysLeft} dni`} />
+      <Topbar title="Dziś" subtitle={`${weekday}, ${fullDate(today)} · cel „${GOAL.name}” do ${fullDate(GOAL.ends_on)}: ${daysLeft >= 0 ? `zostało ${daysLeft} dni` : `${-daysLeft} dni po terminie, ustaw nowy na Tablicy`}`} />
 
       <div className="anim-in space-y-6">
         <div className="grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
           <MetricTile
-            label={`Cel: ${GOAL.clients} płacących klientów`}
-            value={`${paying} / ${GOAL.clients}`}
-            tone={paying >= GOAL.clients ? "success" : daysLeft <= 7 ? "danger" : "accent"}
-            sub={`${clients} pilotów i klientów · ${conversations} rozmów`}
+            label={`Cel: ${GOAL.name}`}
+            value={goalValue !== null ? `${goalValue} / ${GOAL.target_value}` : `cel ${GOAL.target_value}`}
+            tone={goalValue !== null && goalValue >= GOAL.target_value ? "success" : daysLeft <= 7 ? "danger" : "accent"}
+            sub={`${GOAL_METRIC_LABELS[GOAL.metric]} · ${clients} pilotów i klientów · ${conversations} rozmów`}
           />
           <MetricTile label="Rozmowy do ruszenia" value={String(due.all.length)} tone={due.overdue.length ? "danger" : due.all.length ? "accent" : "default"} sub={due.overdue.length ? `${due.overdue.length} po terminie` : "odpowiedzi z maili i DM-ów"} />
           <MetricTile label="Telefony dziś" value={`${callsToday} / ${DAILY_CALL_TARGET}`} tone={callsToday >= DAILY_CALL_TARGET ? "success" : "default"} sub={`${calls.length} w kolejce`} />
           <MetricTile label="DM-y wysłane dziś" value={`${done.length} / ${DAILY_DM_LIMIT}`} tone={done.length >= DAILY_DM_LIMIT ? "success" : "default"} sub={`${todo.length} w kolejce · ${followups.length} follow-upów`} />
         </div>
+
+        {myTasks.length > 0 ? (
+          <Card padding="sm">
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[13.5px]">
+              <Link href="/tablica?zakladka=zadania" className="font-semibold text-ink hover:text-accent">
+                Zadania z Tablicy ({myTasks.length}{myTasksDue.length ? `, ${myTasksDue.length} na dziś lub po terminie` : ""}) →
+              </Link>
+              {myTasks.slice(0, 4).map((t) => (
+                <span key={t.id} className={`text-ink-2 ${t.due_at && warsawDateOf(t.due_at) < today ? "text-danger" : ""}`}>· {t.title}</span>
+              ))}
+            </div>
+          </Card>
+        ) : null}
 
         <Card>
           <CardTitle count={due.all.length} action={<Link href="/rozmowy" className={buttonClass("ghost", "sm")}>Wszystkie rozmowy →</Link>}>

@@ -24,7 +24,7 @@ export default function MobileNav() {
   const pathname = usePathname();
   return (
     <nav
-      className="fixed inset-x-0 bottom-0 z-40 flex items-stretch justify-around border-t border-line bg-surface/95 px-1 pt-1 backdrop-blur-md md:hidden"
+      className="fixed inset-x-0 bottom-0 z-40 flex items-stretch overflow-x-auto border-t border-line bg-surface/95 px-1 pt-1 backdrop-blur-md md:hidden [scrollbar-width:none]"
       style={{ paddingBottom: "max(env(safe-area-inset-bottom), 0.4rem)" }}
     >
       {navItems.map((item) => {
@@ -35,7 +35,7 @@ export default function MobileNav() {
             key={item.href}
             href={item.href}
             aria-current={active ? "page" : undefined}
-            className={`flex min-h-12 min-w-14 flex-1 flex-col items-center justify-center gap-0.5 rounded-lg ${
+            className={`flex min-h-12 min-w-[64px] flex-1 shrink-0 flex-col items-center justify-center gap-0.5 rounded-lg ${
               active ? "text-accent" : "text-ink-3"
             }`}
           >
